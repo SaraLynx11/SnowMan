@@ -56,6 +56,8 @@ El progreso se guarda en el navegador. Una ubicación diferente, otro navegador 
 
 Las animaciones conservan sus fotogramas y duración: los archivos se extrajeron sin recomprimir. Los fondos animados están en formato WebP.
 
+En celulares, el escenario se puede recorrer horizontalmente con el dedo o con las flechas inferiores. Los controles se acomodan a los bordes de la pantalla. Los minijuegos adaptan sus tableros a la altura disponible y mantienen los botones de salida y reintento fuera del tablero. Al girar el dispositivo, la cámara conserva la posición relativa dentro del escenario.
+
 ## Discord
 
 El formulario ya tiene configurada la URL pública de la API y permite escribir. No hay token ni IDs fijos de Discord en los archivos públicos. La entrega real requiere publicar la función y tener configuradas las variables privadas del bot en Vercel. Ver docs/CONECTAR-VERCEL.md.

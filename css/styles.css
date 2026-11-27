@@ -182,3 +182,63 @@ body[data-scene]:not([data-scene='0']) .audio-controls{min-width:0;padding:5px 1
 .discord-claim [data-state=success]{color:#c0e1b2!important}.discord-claim [data-state=error]{color:#ffd0b6!important}
 .discord-claim details{margin-top:12px;font:.75rem/1.5 system-ui,sans-serif;color:#d3bd94}.discord-claim summary{cursor:pointer}.discord-claim details p{font:inherit!important;color:inherit!important;margin:8px 0 0!important}
 @media(max-width:560px){.discord-claim{padding:14px}.discord-claim h3{font-size:1.08rem}}
+
+/* Mobile camera: the entire wide scene must belong to the scrollable area.
+   Centering an oversized child clips its left half before scrolling starts. */
+.scene-pan{display:none}
+@media(max-width:800px){
+ #viewport,body[data-scene]:not([data-scene='0']) #viewport{display:flex;place-items:normal;align-items:flex-start;justify-content:flex-start;overflow-x:auto;overflow-y:hidden;touch-action:pan-x pinch-zoom;scroll-behavior:auto;-webkit-overflow-scrolling:touch}
+ #world,body[data-scene]:not([data-scene='0']) #world{flex:none;justify-self:start;align-self:start;min-width:100%;margin:0;left:0;right:auto;top:0}
+ .hud,body[data-scene]:not([data-scene='0']) .hud{top:max(10px,env(safe-area-inset-top));left:max(10px,env(safe-area-inset-left));right:max(10px,env(safe-area-inset-right));gap:6px}
+ .hud-left,.hud-right{min-width:0}.hud-right{flex-shrink:0}
+ .hud button{min-height:44px}.hud-left .glass{max-width:92px}
+ .wordmark,body[data-scene]:not([data-scene='0']) .wordmark{top:calc(66px + env(safe-area-inset-top));left:12px;right:12px}
+ .wordmark h1{font-size:clamp(1.2rem,5.5vw,1.8rem)}
+ .wordmark span{font-size:.53rem}
+ .bottom-bar,body[data-scene]:not([data-scene='0']) .bottom-bar{top:auto;bottom:max(10px,env(safe-area-inset-bottom));left:max(10px,env(safe-area-inset-left));right:max(10px,env(safe-area-inset-right));align-items:flex-end;gap:8px;pointer-events:none}
+ .bottom-bar .audio-controls,body[data-scene]:not([data-scene='0']) .audio-controls{max-width:calc(100% - 116px);min-width:0;gap:5px;padding:6px;background:#0b1830c9;border:1px solid #f7dfb52b;border-radius:10px;pointer-events:auto;backdrop-filter:none}
+ .audio-details{overflow:hidden}.track-title,body[data-scene]:not([data-scene='0']) .track-title{max-width:100%;font-size:.68rem}
+ .audio-controls .small-label,body[data-scene]:not([data-scene='0']) .audio-controls .small-label{font-size:.43rem;letter-spacing:.06em}
+ .scene-volume{gap:4px;font-size:.58rem}.scene-volume input{width:60px;min-width:40px;height:24px}.scene-volume output{min-width:26px}
+ .bottom-bar .footer-actions{pointer-events:auto;gap:6px;max-width:112px}.footer-actions .mode-button{padding:8px;font-size:.61rem;min-height:32px}
+ .scene-pan{position:fixed;z-index:21;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:4px;border:1px solid #f7dfb52b;border-radius:24px;background:#0b1830c9;color:#f0dbb6}
+ .scene-pan button{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:none;padding:10px;touch-action:manipulation}
+ .scene-pan svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}.scene-pan span{font:.65rem system-ui,sans-serif;white-space:nowrap;pointer-events:none}
+ .collection{top:72px;bottom:145px;right:10px;max-width:calc(100vw - 20px);touch-action:pan-y}
+ dialog{max-height:calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overscroll-behavior:contain;overflow-x:hidden}
+ .close-dialog{width:40px;height:40px;top:4px;right:5px}
+ .setting{flex-wrap:wrap;gap:10px}.name-dialog input{font-size:16px}
+ .album-header>div{min-width:0}.album-header h2{overflow-wrap:anywhere}
+}
+
+/* Keep game controls outside the scrolling board. Boards shrink with the
+   available height; scrolling remains possible with enlarged text. */
+@media(max-width:800px),(max-height:600px){
+ #gameDialog[open]{display:flex;flex-direction:column;gap:0;width:530px;max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom));padding:32px 14px 12px;overflow:hidden}
+ #gameDialog>.small-label{flex:none;font-size:.55rem;line-height:1.3;letter-spacing:.12em}
+ #gameTitle{flex:none;font-size:clamp(1.15rem,3.8dvh,1.65rem);margin:8px 22px 10px;line-height:1.1}
+ #gameArea{min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain;flex:0 1 auto;scrollbar-width:thin}
+ #gameDialog .n4g{margin-top:4px;min-width:0}
+ #gameDialog .n4g-status{font-size:.8rem;gap:8px}
+ #gameDialog .n4g-time-track{margin:7px 0 8px}
+ #gameDialog .n4g-instruction{font-size:.8rem!important;line-height:1.35!important;margin-bottom:8px!important}
+ #gameDialog .n4g-arena,#gameDialog .n4a-arena{height:clamp(144px,calc(100dvh - 310px),300px);width:100%}
+ #gameDialog .n4g-memory{gap:6px}
+ #gameDialog .n4g-card{height:clamp(44px,calc((100dvh - 310px)/3),86px);padding:5px}
+ #gameDialog .n4g-sequence-pad{height:clamp(54px,calc((100dvh - 310px)/2),116px);padding:7px}
+ #gameDialog .n4g-number,#gameDialog .n4g-odd{height:clamp(44px,calc((100dvh - 310px)/3),84px);padding:5px}
+ #gameDialog .n4g-feedback,#gameDialog .n4a-caption{font-size:.75rem!important;line-height:1.3!important;margin:6px 0 0!important;min-height:1.3em}
+ #gameDialog .game-actions{flex:none;gap:8px;margin-top:10px}
+ #gameDialog .game-actions button{min-height:42px;padding:10px 12px;font-size:.8rem}
+ #gameOutcome{flex:none;font-size:.76rem;line-height:1.3;margin:7px 0 0}
+}
+@media(min-width:640px) and (max-height:500px){
+ #gameDialog[open]{width:780px;padding-top:28px}
+ #gameDialog .n4g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);grid-template-rows:auto auto auto 1fr auto;column-gap:16px;align-items:start}
+ #gameDialog .n4g-status{grid-column:1;grid-row:1}
+ #gameDialog .n4g-time-track{grid-column:1;grid-row:2;width:100%}
+ #gameDialog .n4g-instruction{grid-column:1;grid-row:3;text-align:left}
+ #gameDialog .n4g-feedback,#gameDialog .n4a-caption{grid-column:1;grid-row:5;text-align:left}
+ #gameDialog .n4g-arena,#gameDialog .n4a-arena,#gameDialog .n4g-memory,#gameDialog .n4g-sequence,#gameDialog .n4g-number-grid,#gameDialog .n4g-odd-grid{grid-column:2;grid-row:1 / 6}
+ #gameDialog .n4g-arena,#gameDialog .n4a-arena{height:clamp(128px,calc(100dvh - 178px),240px)}
+}
