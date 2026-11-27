@@ -30,19 +30,19 @@ function runtime(){
   focus(){}
   querySelectorAll(selector){const list=[];for(const n of this.children){if(selector==='button'?n.tagName==='button':selector.startsWith('.')&&n.classList.contains(selector.slice(1)))list.push(n);list.push(...n.querySelectorAll(selector));}return list;}
   getBoundingClientRect(){geometryReads++;return {width:400,height:260,left:0,top:0};}
-  getContext(){return this.ctx??=new Proxy({ball:null,rects:[],clearRect(){this.rects=[];},arc(x,y,r){this.ball={x,y,r};},fillRect(x,y,w,h){this.rects.push({x,y,w,h,color:this.fillStyle});}}, {get(o,k){return k in o?o[k]:(()=>{});}});}
+  getContext(){return this.ctx??=new Proxy({ball:null,rects:[],createLinearGradient(){return {addColorStop(){}};},clearRect(){this.rects=[];},arc(x,y,r){this.ball={x,y,r};},fillRect(x,y,w,h){this.rects.push({x,y,w,h,color:this.fillStyle});}}, {get(o,k){return k in o?o[k]:(()=>{});}});}
   animate(frames,options){this.animationFrames.push(frames);let done;const finished=new Promise(r=>done=r);const id=clock.set(done,options.duration+(options.delay||0));return {finished,cancel(){clock.clear(id);done();}};}
  }
  doc.hidden=false;doc.createElement=tag=>new Element(tag);
  const ctx=vm.createContext({window:root,document:doc,performance:{now:()=>clock.now},setTimeout:(fn,ms)=>clock.set(fn,ms),clearTimeout:clock.clear,setInterval:(fn,ms)=>clock.set(fn,ms,ms),clearInterval:clock.clear,requestAnimationFrame:clock.raf,cancelAnimationFrame:clock.clear,crypto:require('node:crypto').webcrypto,Uint32Array,matchMedia:()=>({matches:false})});
  return {clock,root,doc,ctx,Element,get geometryReads(){return geometryReads;}};
 }
-function game(mode,motion=true){const r=runtime(),results=[],container=new r.Element();vm.runInContext(fs.readFileSync('js/games/arcade.js','utf8'),r.ctx);vm.runInContext(fs.readFileSync('js/games/minigames.js','utf8'),r.ctx);const controller=r.root.NavidadGames.run(mode,{container,assets:{gifts:['a','b','c','d','e','f']},motion,onFinish:x=>results.push(x)});return {...r,get geometryReads(){return r.geometryReads;},container,controller,results,find:cls=>container.querySelectorAll('.'+cls)};}
+function game(mode,motion=true){const r=runtime(),results=[],container=new r.Element();vm.runInContext(fs.readFileSync('js/games/icebreaker.js','utf8'),r.ctx);vm.runInContext(fs.readFileSync('js/games/arcade.js','utf8'),r.ctx);vm.runInContext(fs.readFileSync('js/games/minigames.js','utf8'),r.ctx);const controller=r.root.NavidadGames.run(mode,{container,assets:{gifts:['a','b','c','d','e','f']},motion,onFinish:x=>results.push(x)});return {...r,get geometryReads(){return r.geometryReads;},container,controller,results,find:cls=>container.querySelectorAll('.'+cls)};}
 function pointer(button){button.fire('pointerdown');button.fire('click');}
 function winCatch(r){
  for(let step=0;step<400&&!r.results.length;step++){
   for(const target of r.find('n4g-target')){
-   const y=Number(target.style.transform?.match(/,([-\d.]+)px/)[1]);
+   const y=Number(target.style.transform?.match(/,([^,]+)px,/)[1]);
    if(y>=0&&y<230)pointer(target);
   }
   r.clock.advance(40);
@@ -98,11 +98,9 @@ function testsNewGames(){
  const odd=game(5);for(let round=0;round<10;round++){const all=odd.find('n4g-odd'),counts=new Map();for(const b of all)counts.set(b.firstElementChild.src,(counts.get(b.firstElementChild.src)||0)+1);const different=all.find(b=>counts.get(b.firstElementChild.src)===1);assert(different);pointer(different);}
  odd.clock.advance(100);assert(odd.results[0].won);assert.equal(odd.results[0].score,10);assert.equal(odd.clock.jobs.size,0);
  const wrongOdd=game(5),all=wrongOdd.find('n4g-odd'),common=all.find(b=>all.filter(c=>c.firstElementChild.src===b.firstElementChild.src).length===8);for(let n=0;n<3;n++)pointer(common);wrongOdd.clock.advance(100);assert.equal(wrongOdd.results[0].won,false);
- const pong=game(6),pongArena=pong.find('n4a-arena')[0],canvas=pong.find('n4a-canvas')[0];assert.equal(pong.clock.jobs.size,0,'Arcade waits for the start button');pointer(pong.find('n4a-start')[0]);
- const beforeFrames=pong.geometryReads;pong.clock.advance(80);assert.equal(pong.geometryReads,beforeFrames,'Canvas frames cannot read DOM geometry');
- for(let i=0;i<1500&&!pong.results.length;i++){pongArena.fire('pointermove',{clientX:canvas.ctx.ball.x,pointerType:'mouse'});pong.clock.advance(16);}
- assert.equal(pong.results.length,1);assert(pong.results[0].won);assert.equal(pong.results[0].score,3);assert.equal(pong.clock.jobs.size,0);
- const missedPong=game(6);pointer(missedPong.find('n4a-start')[0]);missedPong.find('n4a-arena')[0].fire('pointermove',{clientX:0,pointerType:'mouse'});missedPong.clock.advance(32100);assert.equal(missedPong.results[0].won,false);assert.equal(missedPong.clock.jobs.size,0);
+ const ice=game(6);assert.equal(ice.clock.jobs.size,0,'Icebreaker waits for the start button');pointer(ice.find('n4a-start')[0]);
+ const beforeFrames=ice.geometryReads;ice.clock.advance(80);assert.equal(ice.geometryReads,beforeFrames,'Canvas frames cannot read DOM geometry');
+ for(let attempt=0;attempt<4&&!ice.results.length;attempt++){ice.clock.advance(70000);if(!ice.results.length)pointer(ice.find('n4a-start')[0]);}assert.equal(ice.results[0].won,false);assert.equal(ice.clock.jobs.size,0);
  const tap=game(7),tapArena=tap.find('n4a-arena')[0];pointer(tap.find('n4a-start')[0]);tapArena.fire('keydown',{key:' '});tap.doc.fire('keyup',{key:' '});tap.clock.advance(16);assert(tap.find('n4a-canvas')[0].ctx.rects.some(p=>p.color==='#fff0b5'&&p.w===4),'A quick space tap must fire even before the next frame');tap.controller.stop();assert.equal(tap.clock.jobs.size,0);
  const aliens=game(7),arena=aliens.find('n4a-arena')[0],space=aliens.find('n4a-canvas')[0];pointer(aliens.find('n4a-start')[0]);arena.fire('pointerdown',{clientX:200,pointerType:'mouse'});
  for(let i=0;i<1900&&!aliens.results.length;i++){

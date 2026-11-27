@@ -29,5 +29,5 @@ try{
  const music=await fetch(base+'/'+assets.audio[0].src,{headers:{Range:'bytes=0-99'}});assert.equal(music.status,206);assert.equal((await music.arrayBuffer()).byteLength,100);assert.equal(music.headers.get('content-type'),'audio/mp4');
 }finally{server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}
 process.chdir(ROOT);const require=createRequire(import.meta.url);
-for(const test of ['core','interactions','cards','audio','discord','reset'])await require(path.join(ROOT,'tests',test+'.cjs'));
+for(const test of ['core','icebreaker','interactions','cards','audio','discord','reset'])await require(path.join(ROOT,'tests',test+'.cjs'));
 console.log(`PASS: ${audit.uniqueAssets} archivos multimedia íntegros; referencias locales; 25 premios; 43 tarjetas; 8 retos; servidor con audio por rangos y carpetas privadas excluidas.`);

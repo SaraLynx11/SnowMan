@@ -56,7 +56,9 @@ El progreso se guarda en el navegador. Una ubicación diferente, otro navegador 
 
 Las animaciones conservan sus fotogramas y duración: los archivos se extrajeron sin recomprimir. Los fondos animados están en formato WebP.
 
-En celulares, el escenario se puede recorrer horizontalmente con el dedo o con las flechas inferiores. Los controles se acomodan a los bordes de la pantalla. Los minijuegos adaptan sus tableros a la altura disponible y mantienen los botones de salida y reintento fuera del tablero. Al girar el dispositivo, la cámara conserva la posición relativa dentro del escenario.
+En celulares, el escenario se recorre horizontalmente deslizando el dedo. La música muestra un único icono: al tocarlo se despliegan el volumen y el botón de silencio; al volver a tocarlo o tocar fuera se cierra. Los minijuegos adaptan sus tableros a la altura disponible y mantienen los botones de salida y reintento fuera del tablero. Al girar el dispositivo, la cámara conserva la posición relativa dentro del escenario.
+
+El reto de pelota es **Rompehielos navideño**: tres niveles, 49 bloques en total y tres vidas iniciales. Cada nivel aumenta la velocidad, reduce la barra y agrega hielo resistente. Los bloques verdes pueden dar barra ancha, escudo o una vida; los violetas pueden reducir la barra o soltar un copo gigante que ocupa casi la mitad del tablero y quita una vida al tocarla. El regalo se entrega al superar los tres niveles. Perder permite reintentar inmediatamente desde el primero.
 
 ## Discord
 

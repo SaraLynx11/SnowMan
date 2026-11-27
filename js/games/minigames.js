@@ -1,11 +1,12 @@
 /* Immediate pointer/keyboard input; one clock, bounded animation work and full cleanup. */
 (function(root){
 'use strict';
-const titles=Object.freeze(['Atrapá los paquetes','Memoria navideña','Encendé las luces','Seguí la secuencia','Ordená los paquetes','El regalo diferente','Barra y pelota','Defendé la Navidad']);
+const titles=Object.freeze(['Atrapá los paquetes','Memoria navideña','Encendé las luces','Seguí la secuencia','Ordená los paquetes','El regalo diferente','Rompehielos navideño','Defendé la Navidad']);
 function run(type,{container,assets={},onFinish,motion=true}={}){
  if(!container||typeof container.replaceChildren!=='function')throw new TypeError('Falta el contenedor del juego');
  const mode=((Number(type)||0)%8+8)%8;
- if(mode>=6)return root.NavidadArcade.run(mode,{container,onFinish,motion});
+ if(mode===6)return root.NavidadIcebreaker.run({container,onFinish,motion});
+ if(mode===7)return root.NavidadArcade.run(mode,{container,onFinish,motion});
  const gifts=assets.gifts||[],goal=[14,6,16,4,12,10][mode],duration=[16000,26000,14000,38000,18000,16000][mode];
  let live=true,ended=false,delivered=false,score=0,raf=0,ticker=0,pausedAt=null,lastSecond=-1;
  let deadline=performance.now()+duration,paint=()=>{},resumeFrames=()=>{},timedStep=()=>{},shiftPause=()=>{};
