@@ -1,0 +1,7 @@
+{
+  "name": "navidad-discord-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adaptador privado para el canje del rol navideño",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,1 @@
+document.getElementById('nameDialog').addEventListener('cancel',e=>e.preventDefault());document.getElementById('nameForm').addEventListener('submit',e=>e.preventDefault());document.getElementById('nameDialog').showModal();

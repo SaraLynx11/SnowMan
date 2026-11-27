@@ -1,0 +1,808 @@
+{
+  "sourceFile": "Sara_Lynx Navidad 2026.html",
+  "sourceSHA256": "d0aab1bb411673d2e310fa7faafe22ecac7e13e1f401a091070f108f8c78bc49",
+  "assetReferences": 125,
+  "uniqueAssets": 119,
+  "totalAssetBytes": 96750985,
+  "assets": [
+    {
+      "file": "assets/images/memes/carbon-01.jpg",
+      "mime": "image/jpeg",
+      "bytes": 35647,
+      "sha256": "00a148e3e19d75dd28e321956a1e8eba2e5683737515ff650e9d097331d854b8"
+    },
+    {
+      "file": "assets/images/memes/carbon-02.jpg",
+      "mime": "image/jpeg",
+      "bytes": 95714,
+      "sha256": "960db8066e570280cfcfb9b562e9938d4a17e47db6c02346dabfa6c845183941"
+    },
+    {
+      "file": "assets/images/memes/carbon-03.jpg",
+      "mime": "image/jpeg",
+      "bytes": 51409,
+      "sha256": "347d1c39138c78b47b7ea82719b53c216c240e79854e43bc94c5fdc952b5ae5b"
+    },
+    {
+      "file": "assets/images/memes/carbon-04.jpg",
+      "mime": "image/jpeg",
+      "bytes": 44943,
+      "sha256": "e6f28dd89ac0d36020514b8be5c07267291884b4d6b5942ccda75f2c48849bbe"
+    },
+    {
+      "file": "assets/images/memes/carbon-05.jpg",
+      "mime": "image/jpeg",
+      "bytes": 41230,
+      "sha256": "8f3d8cd4467547b5b6a94fd8fb18ac5a073201af6031f14edfa2704a481a4f77"
+    },
+    {
+      "file": "assets/images/village/exterior-closed.jpg",
+      "mime": "image/jpeg",
+      "bytes": 336245,
+      "sha256": "0a12836c2cdc94905ebf8ade9e40e129236c05591ad36a65f612154ced0755c6"
+    },
+    {
+      "file": "assets/images/village/exterior-open.jpg",
+      "mime": "image/jpeg",
+      "bytes": 339272,
+      "sha256": "f8d06a9889b338495435b0f18a346931965f68c1825ce03899a2208355d44f42"
+    },
+    {
+      "file": "assets/images/rooms/casa-1-animation.webp",
+      "mime": "image/webp",
+      "bytes": 8381384,
+      "sha256": "7868f8b7724716e354979d2e7082d536879a6a300b86464b48f8477c8dcf2a9d"
+    },
+    {
+      "file": "assets/images/rooms/casa-1-still.webp",
+      "mime": "image/webp",
+      "bytes": 423430,
+      "sha256": "e3b2f64192bc440127c4e1152a9c57d68367f1be05218115a5afa0e76f3e692b"
+    },
+    {
+      "file": "assets/images/rooms/casa-1-thumbnail.webp",
+      "mime": "image/webp",
+      "bytes": 54536,
+      "sha256": "764dce32056d9ecf73ddabaa4c96a7c3cb763805d98227cc626c287df8015fc8"
+    },
+    {
+      "file": "assets/images/rooms/casa-2-animation.webp",
+      "mime": "image/webp",
+      "bytes": 16085666,
+      "sha256": "41d76fc33cab4a4d95dae473deebcb68b6df3976308759a02e6e8f6039c8e9d4"
+    },
+    {
+      "file": "assets/images/rooms/casa-2-still.webp",
+      "mime": "image/webp",
+      "bytes": 529142,
+      "sha256": "a4d67bf60c3dca6d925e7563313e87093706164725e6a2030366b6634a6d2c17"
+    },
+    {
+      "file": "assets/images/rooms/casa-2-thumbnail.webp",
+      "mime": "image/webp",
+      "bytes": 62594,
+      "sha256": "081b168692c171a224b60927fd7060aba600284a39eb9d597237d2e0ff2cb021"
+    },
+    {
+      "file": "assets/images/rooms/casa-3-animation.webp",
+      "mime": "image/webp",
+      "bytes": 680272,
+      "sha256": "2ec7b46207724f56057b31b6488e878ce1abfcbdfd541b255e8fd49c82aa28d4"
+    },
+    {
+      "file": "assets/images/rooms/casa-3-thumbnail.webp",
+      "mime": "image/webp",
+      "bytes": 81710,
+      "sha256": "0056470fe49cda01f5f31c1877fb9721ec463e34c1a4d6bf77bd9dac06992dce"
+    },
+    {
+      "file": "assets/images/rooms/casa-4-animation.webp",
+      "mime": "image/webp",
+      "bytes": 17574888,
+      "sha256": "74180134492a38c6f8531890f56a9f85f2bbef01ed458400035d0163d8734ed2"
+    },
+    {
+      "file": "assets/images/rooms/casa-4-still.webp",
+      "mime": "image/webp",
+      "bytes": 610466,
+      "sha256": "ea1592ad011345366e72bd68d90d5975a241fce276918c5cb55600741da94e73"
+    },
+    {
+      "file": "assets/images/rooms/casa-4-thumbnail.webp",
+      "mime": "image/webp",
+      "bytes": 64802,
+      "sha256": "7a51a1ee69a3cd7382b325ba85722ad81d2e631255f7be2546436aca8fe39784"
+    },
+    {
+      "file": "assets/images/rooms/casa-5-animation.webp",
+      "mime": "image/webp",
+      "bytes": 24344794,
+      "sha256": "a1b47f749a786e22c3fef786dc264445b6235b06da2b17e64dbd99a59e19bdf2"
+    },
+    {
+      "file": "assets/images/rooms/casa-5-still.webp",
+      "mime": "image/webp",
+      "bytes": 461450,
+      "sha256": "4ce00f3bc913e781cec1a56251c96220c3b3e4eda27ded515969547a464f2d30"
+    },
+    {
+      "file": "assets/images/rooms/casa-5-thumbnail.webp",
+      "mime": "image/webp",
+      "bytes": 59064,
+      "sha256": "b2dbbe1c03dafbb0525f782a521cf0e99814f0a98df4b820ecbbf7e1fca86ae2"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-1-closed.webp",
+      "mime": "image/webp",
+      "bytes": 54206,
+      "sha256": "522eb39588c0f1cadb9b20b9d40c7b0e84119e79e81953d630f40aeb674ea2ed"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-1-open.webp",
+      "mime": "image/webp",
+      "bytes": 59048,
+      "sha256": "a667f5451bc66528175da4de714a604ce13e1311227d8dd4fccc00d13fd4e2be"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-2-closed.webp",
+      "mime": "image/webp",
+      "bytes": 55730,
+      "sha256": "44fa47b4d4ba55da4e5c017bf3e571edcf9c60c0f0362023b14f28a13492f384"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-2-open.webp",
+      "mime": "image/webp",
+      "bytes": 54776,
+      "sha256": "f13d99c4be23324e27f3f1c29e9c8d7a780fd53097b6fa681393e99dab03a307"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-3-closed.webp",
+      "mime": "image/webp",
+      "bytes": 57594,
+      "sha256": "c68290114b53723552fd5dd8af91a85c4110df23d56e49d81c8fc26bd129a8d6"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-3-open.webp",
+      "mime": "image/webp",
+      "bytes": 64562,
+      "sha256": "787b6179635bf849d50c2c9d420c2ce33bebb0f70efe0171aeb4edcb93449f0b"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-4-closed.webp",
+      "mime": "image/webp",
+      "bytes": 61690,
+      "sha256": "b213f3f162e5fbb40df69f28adcb404e94441a8271530ce5de59eb0e084bcb92"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-4-open.webp",
+      "mime": "image/webp",
+      "bytes": 69764,
+      "sha256": "b3b7989b2a314066036c529b07ac1cb2e45c83260145149ef338c7860d8d4fdc"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-5-closed.webp",
+      "mime": "image/webp",
+      "bytes": 57830,
+      "sha256": "34faa401922a36b6f233b3b44600d56ad5f3d1eaf172168f0fbe0995855ad4f2"
+    },
+    {
+      "file": "assets/images/gifts/casa-1-regalo-5-open.webp",
+      "mime": "image/webp",
+      "bytes": 58184,
+      "sha256": "e5ebc4db57b97aee448498c02c8958576c2e90e02d57adc21bad1444d2362381"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-1-closed.webp",
+      "mime": "image/webp",
+      "bytes": 74996,
+      "sha256": "a78f6b562bd86e8cfc6d74eebf0303edc614962c0729d92744514842b1debbc6"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-1-open.webp",
+      "mime": "image/webp",
+      "bytes": 75634,
+      "sha256": "ca829781f2f3160ab8cb81583e4a35787056364773a1bec754319d12f36a9ad8"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-2-closed.webp",
+      "mime": "image/webp",
+      "bytes": 77566,
+      "sha256": "90b03a4295f0bf8d6a8e281e393c598ba2dd0aead48167deb4a08c7f668666b7"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-2-open.webp",
+      "mime": "image/webp",
+      "bytes": 81846,
+      "sha256": "1967ef603a54daa16471bad3b13e410209cdb8901e57a4ff16681a9d3ee97e7e"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-3-closed.webp",
+      "mime": "image/webp",
+      "bytes": 84784,
+      "sha256": "8063e50c17e339e89e40884c95c16f1175ce42c53364e1ce51ef5bba044745e1"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-3-open.webp",
+      "mime": "image/webp",
+      "bytes": 87382,
+      "sha256": "4c984274c9f6906d43e6add2e1d9a7ff0e0959dff8d11760bb2e9638c3602259"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-4-closed.webp",
+      "mime": "image/webp",
+      "bytes": 75192,
+      "sha256": "d82b0708d27a1e3e41633758defb164f973d4d6270203648c5b28f5ac4ad619e"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-4-open.webp",
+      "mime": "image/webp",
+      "bytes": 78540,
+      "sha256": "0e2eda5b06385fa3a52a13ac2d6b7d58abcc0fa309d45d01c41931c87f2f8474"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-5-closed.webp",
+      "mime": "image/webp",
+      "bytes": 69914,
+      "sha256": "5b2931ee8ea38a65392f1aa69fe372f1b5c15c3e23dd5ab4056cec63f574bfb2"
+    },
+    {
+      "file": "assets/images/gifts/casa-2-regalo-5-open.webp",
+      "mime": "image/webp",
+      "bytes": 72958,
+      "sha256": "432c2c402234ba38d051d403b9cd283ea892e864d1c68f3f2a38bf21341cf662"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-1-closed.webp",
+      "mime": "image/webp",
+      "bytes": 62872,
+      "sha256": "bdf43ff8e8b05ff2f98188ba7bd94504eabbe0cb419c887cdbe7c96150ba97c2"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-1-open.webp",
+      "mime": "image/webp",
+      "bytes": 71714,
+      "sha256": "eb34690eca622a777175b66e7fbfcfb088a5626fed603cd47d78cba7056f62b7"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-2-closed.webp",
+      "mime": "image/webp",
+      "bytes": 81558,
+      "sha256": "a533eff321dea636a21f8dc0ed8ed988354014eab30011b1ce3902a147dc6269"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-2-open.webp",
+      "mime": "image/webp",
+      "bytes": 80416,
+      "sha256": "0f6ba4c010bc9f8e80d380d40ab6b90479a9b084a9abc855e0e01ef0fce0141b"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-3-closed.webp",
+      "mime": "image/webp",
+      "bytes": 75228,
+      "sha256": "b3ae85c9e5c6ce86d556b6765acf2204986ae991e6ec7f528ac957e62de64328"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-3-open.webp",
+      "mime": "image/webp",
+      "bytes": 78362,
+      "sha256": "fa27deb015fe0698ffec7ba8ba7ab7da319c87fac1a1c7e783d259e54b0c32d7"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-4-closed.webp",
+      "mime": "image/webp",
+      "bytes": 117482,
+      "sha256": "dcffc88ea504ac5b4021d54214ce6b3138e2d35db21ad297045106f434baa83e"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-4-open.webp",
+      "mime": "image/webp",
+      "bytes": 98196,
+      "sha256": "dd68fa62c3177708f9584f6238111ccde3fbb49d29a12965a80ddcc961585978"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-5-closed.webp",
+      "mime": "image/webp",
+      "bytes": 95350,
+      "sha256": "2c5803ab8a95660693045264054497821eaccde45135dede9e0015cb7d36920b"
+    },
+    {
+      "file": "assets/images/gifts/casa-3-regalo-5-open.webp",
+      "mime": "image/webp",
+      "bytes": 82846,
+      "sha256": "2830bdfddc877149dab07fd699ee5b0d13cee49e3f6abf5686075903c899c13c"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-1-closed.webp",
+      "mime": "image/webp",
+      "bytes": 95100,
+      "sha256": "5305d2fdaf1abe2e793803c7e69d9ff6ba06eb010eb854f38286b88d89a3c40a"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-1-open.webp",
+      "mime": "image/webp",
+      "bytes": 100312,
+      "sha256": "b5a5324601c37e677fdf77b44c373a4519f84bbb75477dd835302ad7338446bf"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-2-closed.webp",
+      "mime": "image/webp",
+      "bytes": 100054,
+      "sha256": "90e3d0c658540708ffa4bb831aef38e5093a6ad33ec54a32d2ceea327f4682fb"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-2-open.webp",
+      "mime": "image/webp",
+      "bytes": 105546,
+      "sha256": "a899322a1adc257354f81b598cea559662643373cd5e5862e1db7e04d804b559"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-3-closed.webp",
+      "mime": "image/webp",
+      "bytes": 101468,
+      "sha256": "694e8479d9bc77ed48cade596222b59a175664c6f3d79a93c2d2f68370f7c2dc"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-3-open.webp",
+      "mime": "image/webp",
+      "bytes": 106800,
+      "sha256": "4f3bde971275e740c0a506968c27617ae0234766b8cd39bc65b3f5418165425d"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-4-closed.webp",
+      "mime": "image/webp",
+      "bytes": 98926,
+      "sha256": "25353c5106d38144ae227bbfdded69c39388d679c73d5cf068231c957aede8ad"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-4-open.webp",
+      "mime": "image/webp",
+      "bytes": 109336,
+      "sha256": "8226fc69636e19e6a72d499a98a0279ba6bbb3ee113769f780de091fa9ade469"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-5-closed.webp",
+      "mime": "image/webp",
+      "bytes": 95346,
+      "sha256": "77da826f5076ae15f1b3d5935d32c873cb0c4381a7c4923fa0d0681611f77877"
+    },
+    {
+      "file": "assets/images/gifts/casa-4-regalo-5-open.webp",
+      "mime": "image/webp",
+      "bytes": 107842,
+      "sha256": "46adcda0813b5673111dad39300b3c85b36e80a655b2d365a86bd20803a05951"
+    },
+    {
+      "file": "assets/images/gifts/casa-5-regalo-1-closed.webp",
+      "mime": "image/webp",
+      "bytes": 82738,
+      "sha256": "22c869e5219747c50ff02d96f29e180f9b8a50a9232a6268fd1f558e939cb04a"
+    },
+    {
+      "file": "assets/images/gifts/casa-5-regalo-1-open.webp",
+      "mime": "image/webp",
+      "bytes": 98956,
+      "sha256": "286d405596bfee2218da2b1026f6eb206cceac05bc8a341d64e1e09117e84c15"
+    },
+    {
+      "file": "assets/images/gifts/casa-5-regalo-2-closed.webp",
+      "mime": "image/webp",
+      "bytes": 81084,
+      "sha256": "c809c1141ea631155099a0f9e12d4df8f5a7aeeef6fb89329f935c021b191b93"
+    },
+    {
+      "file": "assets/images/gifts/casa-5-regalo-2-open.webp",
+      "mime": "image/webp",
+      "bytes": 95946,
+      "sha256": "bb6fc89b896b4e967bf88f95e799804bc9b5539fca8d915978cf1088b6c6c8f3"
+    },
+    {
+      "file": "assets/images/gifts/casa-5-regalo-3-closed.webp",
+      "mime": "image/webp",
+      "bytes": 82508,
+      "sha256": "4a14f4937eefd94e304d7ff975460ac51ff178eaf9d2c3f5561667e56a0190e5"
+    },
+    {
+      "file": "assets/images/gifts/casa-5-regalo-3-open.webp",
+      "mime": "image/webp",
+      "bytes": 99732,
+      "sha256": "efe2ab6361e4f6dafa39749f7251db5f99999d78fbbad6751d482390734ee2a9"
+    },
+    {
+      "file": "assets/images/gifts/casa-5-regalo-4-closed.webp",
+      "mime": "image/webp",
+      "bytes": 83824,
+      "sha256": "f5d7664d13a4ff3268e011f3d5a6f2c9c55a1f34abe7fb2c2fec366e58b82a79"
+    },
+    {
+      "file": "assets/images/gifts/casa-5-regalo-4-open.webp",
+      "mime": "image/webp",
+      "bytes": 95888,
+      "sha256": "08aa94225424a3f3a78d0de3a9a10ec98e974458a4e52a09f594789a4058d358"
+    },
+    {
+      "file": "assets/images/gifts/premio-principal.jpg",
+      "mime": "image/jpeg",
+      "bytes": 32783,
+      "sha256": "4936049d5cc460e2f28e98c19bbfa9e9835d6a273b6ecc611bcbe38d9f4fc2ac"
+    },
+    {
+      "file": "assets/images/cards/disney/disney-01.webp",
+      "mime": "image/webp",
+      "bytes": 160468,
+      "sha256": "bb668b18e7380254b27b7685a4c5782a609be80d2eda091171d0f511b626a2b8"
+    },
+    {
+      "file": "assets/images/cards/disney/disney-02.webp",
+      "mime": "image/webp",
+      "bytes": 109390,
+      "sha256": "76e28e3daf972a84e776ba21dbb0245246e9959fa1bd8a3e78ba1cc6333d7935"
+    },
+    {
+      "file": "assets/images/cards/disney/disney-03.webp",
+      "mime": "image/webp",
+      "bytes": 73004,
+      "sha256": "90ff2c747f56dae28cc6999948215572a6b43dd735a03cffbe55dd9623ab77f4"
+    },
+    {
+      "file": "assets/images/cards/disney/disney-04.webp",
+      "mime": "image/webp",
+      "bytes": 149872,
+      "sha256": "ff3d30927dc741d0128fc1f80b305da742bdb38779b46c8d3e28442e647f5b29"
+    },
+    {
+      "file": "assets/images/cards/disney/disney-05.webp",
+      "mime": "image/webp",
+      "bytes": 63886,
+      "sha256": "fcde105cd94a7077bce7118b095225990da8450cced1effd2aa2c964d1ade244"
+    },
+    {
+      "file": "assets/images/cards/disney/disney-06.webp",
+      "mime": "image/webp",
+      "bytes": 117824,
+      "sha256": "2d4ba1b7375d9464f9ae90003859f9a4f095a5482ef527ab55f96726349a0f8f"
+    },
+    {
+      "file": "assets/images/cards/disney/disney-07.webp",
+      "mime": "image/webp",
+      "bytes": 111616,
+      "sha256": "fb26bd5739a9789d52575486c49d76ce8a8947d69a89723ed359808399a7e216"
+    },
+    {
+      "file": "assets/images/cards/disney/disney-08.webp",
+      "mime": "image/webp",
+      "bytes": 94790,
+      "sha256": "30cbbd8634dc989c7c9201ce72ddbd999e60de4b897a8c52167c5c15e6314aa1"
+    },
+    {
+      "file": "assets/images/cards/grinch/grinch-01.webp",
+      "mime": "image/webp",
+      "bytes": 88898,
+      "sha256": "c34b3b2fd54122ef7b990e096604db429e6f5af67b0581edb3caa1420e7564c3"
+    },
+    {
+      "file": "assets/images/cards/grinch/grinch-02.webp",
+      "mime": "image/webp",
+      "bytes": 53404,
+      "sha256": "5b0c11b84b035749016d4d13070042906841018c27ca3a67f205b07fd0129062"
+    },
+    {
+      "file": "assets/images/cards/grinch/grinch-03.webp",
+      "mime": "image/webp",
+      "bytes": 144684,
+      "sha256": "a37a32d3f3371b940181fd83b870388d8279562a9c2728979392350a474fbff4"
+    },
+    {
+      "file": "assets/images/cards/grinch/grinch-04.webp",
+      "mime": "image/webp",
+      "bytes": 89512,
+      "sha256": "765e45b6545d82809354189ac5724094b0417f4e1d367f63d14ad3284b720f0c"
+    },
+    {
+      "file": "assets/images/cards/grinch/grinch-05.webp",
+      "mime": "image/webp",
+      "bytes": 50200,
+      "sha256": "3a628e5fa0dbfa53aa2c2adab8c3808eebae5870624f7f0b669865bfb0f2d6c0"
+    },
+    {
+      "file": "assets/images/cards/grinch/grinch-06.webp",
+      "mime": "image/webp",
+      "bytes": 63368,
+      "sha256": "6e477cfc460df50e2d9177b350e8c53bc94fc07e4e4847c74e6a470a8a497c93"
+    },
+    {
+      "file": "assets/images/cards/grinch/grinch-07.webp",
+      "mime": "image/webp",
+      "bytes": 45916,
+      "sha256": "e335c28dea1473bfb34c2581e23587b4935c50e0bd3fc63e8285f5a1c04fdf62"
+    },
+    {
+      "file": "assets/images/cards/grinch/grinch-08.webp",
+      "mime": "image/webp",
+      "bytes": 72592,
+      "sha256": "588150c4cf4bd89b9e890bffd1c2d4652d1f4ae76f27b94be34e37b91ff79560"
+    },
+    {
+      "file": "assets/images/cards/grinch/grinch-09.webp",
+      "mime": "image/webp",
+      "bytes": 109312,
+      "sha256": "f37524c2e72ccce40ce75d4f7b15fc02cf12fb224e0c0f8d8a223a55ef4ecaeb"
+    },
+    {
+      "file": "assets/images/cards/jack/jack-01.webp",
+      "mime": "image/webp",
+      "bytes": 54598,
+      "sha256": "f306307b68c9b3b5e31ced07a48663c13c0d9656713d61391ed9b3bcce94f4cc"
+    },
+    {
+      "file": "assets/images/cards/jack/jack-02.webp",
+      "mime": "image/webp",
+      "bytes": 87844,
+      "sha256": "2a6df8472797f0d55387475facc5fd2e7d4c662b6db8703b9d3d629f445b91cc"
+    },
+    {
+      "file": "assets/images/cards/jack/jack-03.webp",
+      "mime": "image/webp",
+      "bytes": 55178,
+      "sha256": "d34b0f7067da246bc8bac70dd74ec53a763fee66cebb904462d7c945796c7b3a"
+    },
+    {
+      "file": "assets/images/cards/jack/jack-04.webp",
+      "mime": "image/webp",
+      "bytes": 145022,
+      "sha256": "3d6f5b2ad76f8dd64e1d89d074c94fe8c937022e5e2e937b207895bda79134ae"
+    },
+    {
+      "file": "assets/images/cards/jack/jack-05.webp",
+      "mime": "image/webp",
+      "bytes": 80438,
+      "sha256": "32a53a75f4661cf037cc80076376560f995b7742bcba3db0e6a923ab58fc2151"
+    },
+    {
+      "file": "assets/images/cards/jack/jack-06.webp",
+      "mime": "image/webp",
+      "bytes": 121404,
+      "sha256": "f4489bf0948e645d03278a968ba07637aac4ae60e0a13ab30bdc14e2c4099665"
+    },
+    {
+      "file": "assets/images/cards/pooh/pooh-01.webp",
+      "mime": "image/webp",
+      "bytes": 114460,
+      "sha256": "bf5c2644f4b27478ecf9753cfdd0772e7f4e091dfc2e5f9b857f0766a4f9cca1"
+    },
+    {
+      "file": "assets/images/cards/pooh/pooh-02.webp",
+      "mime": "image/webp",
+      "bytes": 124750,
+      "sha256": "d34811e050538fcd23e8da9fc9c542e8e18df7690fa026173be7c516b6c9b48a"
+    },
+    {
+      "file": "assets/images/cards/pooh/pooh-03.webp",
+      "mime": "image/webp",
+      "bytes": 80498,
+      "sha256": "b39d8442871fdb9cb46494abb808fbeeb5436de0ea2b78990915dc527de31059"
+    },
+    {
+      "file": "assets/images/cards/pooh/pooh-04.webp",
+      "mime": "image/webp",
+      "bytes": 44616,
+      "sha256": "154ff475ac416f5d58b544d6012d0066297b3dff92a799f9ccc997c3c893de54"
+    },
+    {
+      "file": "assets/images/cards/harry/harry-01.webp",
+      "mime": "image/webp",
+      "bytes": 196412,
+      "sha256": "4160b7d4ec164afe89527e39f1ce963b9ec6efd1dc4b9ae0513e82fc35871ca8"
+    },
+    {
+      "file": "assets/images/cards/harry/harry-02.webp",
+      "mime": "image/webp",
+      "bytes": 99488,
+      "sha256": "c6054388c63888c45a1acd301042780ee2aa6b4d75c5e48ee6068151185f44de"
+    },
+    {
+      "file": "assets/images/cards/harry/harry-03.webp",
+      "mime": "image/webp",
+      "bytes": 192310,
+      "sha256": "920293560d61a0ba05cb1e7125e59fc207b4060694d622fb290d94c520e7727b"
+    },
+    {
+      "file": "assets/images/cards/harry/harry-04.webp",
+      "mime": "image/webp",
+      "bytes": 96540,
+      "sha256": "8750e984664117574a873a12d2b1b7543d43483bcbbcd564eae8e91f44ea9502"
+    },
+    {
+      "file": "assets/images/cards/harry/harry-05.webp",
+      "mime": "image/webp",
+      "bytes": 369716,
+      "sha256": "91e89473fba6187c19601114bba67bca32397d35bc083f02930a55b71ef259a2"
+    },
+    {
+      "file": "assets/images/cards/harry/harry-06.webp",
+      "mime": "image/webp",
+      "bytes": 242674,
+      "sha256": "8ffdfd7dba5966e164bbb1978f318c4179da30c4169850d93ba63c0461227dc2"
+    },
+    {
+      "file": "assets/images/cards/special/special-01.webp",
+      "mime": "image/webp",
+      "bytes": 107334,
+      "sha256": "133dc2bd71eda65c8341e1d0adfd6e4599f21798f25952e82bbbaafbefbad5c2"
+    },
+    {
+      "file": "assets/images/cards/special/special-02.webp",
+      "mime": "image/webp",
+      "bytes": 70994,
+      "sha256": "197a8e99f03573bb1301b7b751fad55b22cb5cb1ddd2488a256e2c2e91d96bdb"
+    },
+    {
+      "file": "assets/images/cards/special/special-03.webp",
+      "mime": "image/webp",
+      "bytes": 47704,
+      "sha256": "cfd036dd409b29a693d54b9de0d843b2ef164aa5c9c63743be827f298180a2a2"
+    },
+    {
+      "file": "assets/images/cards/special/special-04.webp",
+      "mime": "image/webp",
+      "bytes": 30646,
+      "sha256": "44842a890c4545d8049633afee41dc458da23780aaa6d73a741b3aeec4094184"
+    },
+    {
+      "file": "assets/images/cards/special/special-05.webp",
+      "mime": "image/webp",
+      "bytes": 147064,
+      "sha256": "d9e0023d51c0c618feba45ea011d878217235fcdcd6ff422a3a71dd6c1889daf"
+    },
+    {
+      "file": "assets/images/cards/special/angelito-01.webp",
+      "mime": "image/webp",
+      "bytes": 113652,
+      "sha256": "a3236a17f16646b94706772ce819ef167341a0f8feb6190a7d1ebd21ac39d631"
+    },
+    {
+      "file": "assets/images/cards/special/angelito-02.webp",
+      "mime": "image/webp",
+      "bytes": 44452,
+      "sha256": "bef863af900f643333447d3ab27266cccb2d7344e213a992613decf54a0513cd"
+    },
+    {
+      "file": "assets/images/cards/special/angelito-03.webp",
+      "mime": "image/webp",
+      "bytes": 51440,
+      "sha256": "552543763eb9d2db42a0b89807d986c156de100ebb9f535cc6fc9e11a61708d8"
+    },
+    {
+      "file": "assets/images/cards/special/angelito-04.webp",
+      "mime": "image/webp",
+      "bytes": 48886,
+      "sha256": "78988aeacff7b69790b49f3b35fae7b8ee88b5a9e0ee74be24fcca250e7fd661"
+    },
+    {
+      "file": "assets/images/cards/special/shrek-01.webp",
+      "mime": "image/webp",
+      "bytes": 29266,
+      "sha256": "2e53126c0dadd16c0d5e835c385802fe3bf60fdfd49d3f0d065b49703a4831c3"
+    },
+    {
+      "file": "assets/audio/main.m4a",
+      "mime": "audio/mp4",
+      "bytes": 1427897,
+      "sha256": "4915665cd54b16395a4223a8caef00908d92fd34e6c266fd470b33ee19d80091"
+    },
+    {
+      "file": "assets/audio/casa-1.m4a",
+      "mime": "audio/mp4",
+      "bytes": 4696780,
+      "sha256": "2087ec103dec6594dae652aa704d33d8f20bd551fc2b3dca135105cf554b8d18"
+    },
+    {
+      "file": "assets/audio/casa-2.m4a",
+      "mime": "audio/mp4",
+      "bytes": 3952745,
+      "sha256": "f4cff8d5ab7cd7b86dff5514b2a6e8660e2b80063604264e8d41e709e1f69798"
+    },
+    {
+      "file": "assets/audio/casa-3.m4a",
+      "mime": "audio/mp4",
+      "bytes": 3757605,
+      "sha256": "9c67dc4808c56b9276291c18da77217f68d83dac8ef6759807df1a4c41f1a9a2"
+    },
+    {
+      "file": "assets/audio/casa-4.m4a",
+      "mime": "audio/mp4",
+      "bytes": 2129194,
+      "sha256": "2f9493f0337be78aa9cd41dc78ed2862c4a1553b77a86e8bc1901996c26e9135"
+    },
+    {
+      "file": "assets/audio/casa-5.m4a",
+      "mime": "audio/mp4",
+      "bytes": 2041575,
+      "sha256": "67b7b81b02ae1f7df8e9ab4310cb8e6eb13b64b322b4f06a4ccee579abad2936"
+    }
+  ],
+  "modules": [
+    {
+      "id": "rules",
+      "file": "js/core.js",
+      "sourceSHA256": "d1621c92f8de5a9f53ffa9f906e8b5c530dc24a98c0d052dbfbe3baa88cda044",
+      "sha256": "d1621c92f8de5a9f53ffa9f906e8b5c530dc24a98c0d052dbfbe3baa88cda044",
+      "adapted": false
+    },
+    {
+      "id": "audio",
+      "file": "js/audio.js",
+      "sourceSHA256": "fca321f15aadbd27b1a5086310447a25751481e18bddf9765a4ee10b100a47a6",
+      "sha256": "fb547886ccd4235ae16cd955a46235d522d73391ba7b2932b0d52a731804f937",
+      "adapted": true
+    },
+    {
+      "id": "media-cache",
+      "file": "js/media-cache.js",
+      "sourceSHA256": "8e347efb55fe54454670106ad0c3ec9ff6224f4023d51657020e0f5e14ea00bb",
+      "sha256": "8e347efb55fe54454670106ad0c3ec9ff6224f4023d51657020e0f5e14ea00bb",
+      "adapted": false
+    },
+    {
+      "id": "transition",
+      "file": "js/transitions.js",
+      "sourceSHA256": "59ab5b3f8b84cab2697a92a21752d7594c03bec4723db25f3937a0238b921bf6",
+      "sha256": "59ab5b3f8b84cab2697a92a21752d7594c03bec4723db25f3937a0238b921bf6",
+      "adapted": false
+    },
+    {
+      "id": "arcade-games",
+      "file": "js/games/arcade.js",
+      "sourceSHA256": "720c848c1939e3f205da0210aabc79d8e83054fdde685efda8531ee74637dce2",
+      "sha256": "720c848c1939e3f205da0210aabc79d8e83054fdde685efda8531ee74637dce2",
+      "adapted": false
+    },
+    {
+      "id": "games",
+      "file": "js/games/minigames.js",
+      "sourceSHA256": "b47c76449133ea3000541fed40e83ff37a61b0fda440b107a892b7e3390cafec",
+      "sha256": "b47c76449133ea3000541fed40e83ff37a61b0fda440b107a892b7e3390cafec",
+      "adapted": false
+    },
+    {
+      "id": "cards-rules",
+      "file": "js/cards/core.js",
+      "sourceSHA256": "5f913cbfe19f2063f0ad7748925c1317b3d32cd3357e25493b9f59d2c84e791d",
+      "sha256": "5f913cbfe19f2063f0ad7748925c1317b3d32cd3357e25493b9f59d2c84e791d",
+      "adapted": false
+    },
+    {
+      "id": "cards-app",
+      "file": "js/cards/album.js",
+      "sourceSHA256": "bf5e74ff8313b951c9a43cc5397105422b52b911a22713e396f4d1cdc314f180",
+      "sha256": "bf5e74ff8313b951c9a43cc5397105422b52b911a22713e396f4d1cdc314f180",
+      "adapted": false
+    },
+    {
+      "id": "discord-claim",
+      "file": "js/discord/claim.js",
+      "sourceSHA256": "75bced1cdf07693cd548f79c20e374243331364389927f2abca6f215db52ced2",
+      "sha256": "75bced1cdf07693cd548f79c20e374243331364389927f2abca6f215db52ced2",
+      "adapted": false
+    },
+    {
+      "id": "visitor-reset",
+      "file": "js/reset.js",
+      "sourceSHA256": "5240323f4cf369835f0a5a588006112f7b13f7a040c66886f76cf83a2a7ab5e4",
+      "sha256": "5240323f4cf369835f0a5a588006112f7b13f7a040c66886f76cf83a2a7ab5e4",
+      "adapted": false
+    },
+    {
+      "id": "app",
+      "file": "js/app.js",
+      "sourceSHA256": "c690ad86a3cafba00b302ed8a42e180a02ed308b2eb57474c522d79f72fdbcfb",
+      "sha256": "c690ad86a3cafba00b302ed8a42e180a02ed308b2eb57474c522d79f72fdbcfb",
+      "adapted": false
+    }
+  ],
+  "notes": [
+    "Resource bytes copied exactly; no media recompression.",
+    "Audio validator additionally accepts local audio paths.",
+    "No token or fixed Discord IDs in the frontend.",
+    "Original HTML left unchanged."
+  ]
+}

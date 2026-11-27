@@ -1,0 +1,10 @@
+{
+  "name": "navidad-separada-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calendario navideño con todos sus recursos locales",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node tools/check.mjs"
+  }
+}
