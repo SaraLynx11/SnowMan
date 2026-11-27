@@ -5,7 +5,7 @@ const OPENS_AT=Date.parse('2026-12-24T00:00:00-03:00');
 module.exports=async function handler(req,res){
  res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Vary','Origin');
  const origin=req.headers?.origin;
- const allowed=(process.env.ALLOWED_ORIGINS||'null').split(',').map(v=>v.trim()).filter(Boolean);
+ const allowed=(process.env.ALLOWED_ORIGINS||'null,https://navidad2026-tau.vercel.app').split(',').map(v=>v.trim()).filter(Boolean);
  if(origin&&!allowed.includes(origin))return res.status(403).json({ok:false,error:'Origen no permitido'});
  if(origin)res.setHeader('Access-Control-Allow-Origin',origin);
  res.setHeader('Access-Control-Allow-Methods','POST, OPTIONS');res.setHeader('Access-Control-Allow-Headers','Content-Type');

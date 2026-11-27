@@ -4,6 +4,7 @@
   "private": true,
   "description": "Calendario navideño con todos sus recursos locales",
   "scripts": {
+    "build": "node tools/build-public.mjs",
     "start": "node tools/serve.mjs",
     "test": "node tools/check.mjs"
   }

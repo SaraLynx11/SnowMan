@@ -58,7 +58,7 @@ Las animaciones conservan sus fotogramas y duración: los archivos se extrajeron
 
 ## Discord
 
-La integración sigue preparada y desactivada. No hay token ni IDs fijos de Discord en los archivos públicos. El formulario se habilitará cuando se configure la API. Las credenciales se guardan únicamente en el servidor del bot.
+El formulario ya tiene configurada la URL pública de la API y permite escribir. No hay token ni IDs fijos de Discord en los archivos públicos. La entrega real requiere publicar la función y tener configuradas las variables privadas del bot en Vercel. Ver docs/CONECTAR-VERCEL.md.
 
 La guía está en `server/discord/LEEME.md`. El servidor local incluido entrega solo `index.html`, `css`, `js` y `assets`; no publica la carpeta del bot.
 
@@ -73,3 +73,5 @@ node tools/check.mjs
 ```
 
 Se verifican los recursos extraídos, el inventario, las tarjetas, los ocho juegos, la música, el reinicio y la integración desactivada de Discord. Las llamadas al bot en las pruebas son simuladas.
+
+Para publicar la página y la API juntas en Vercel, ver `docs/CONECTAR-VERCEL.md`. La compilación prepara `dist` con los archivos públicos; la función se detecta desde `api/reclamar.js`.

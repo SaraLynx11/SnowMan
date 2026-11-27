@@ -1,7 +1,7 @@
 /* Public client only. Bot credentials and fixed Discord IDs belong to the API. */
 (function(root){
 'use strict';
-const CONFIG=Object.freeze({"endpoint": "", "timeoutMs": 12000});
+const CONFIG=Object.freeze({"endpoint": "https://navidad2026-tau.vercel.app/api/reclamar", "timeoutMs": 12000});
 function create({section,form,input,submit,status,help,fetcher=root.fetch?.bind(root)}={}){
  if(!section||!form||!input||!submit||!status)throw new TypeError('Falta el formulario de Discord');
  const endpoint=CONFIG.endpoint,validEndpoint=(()=>{if(!endpoint)return false;try{const u=new URL(endpoint);return u.protocol==='https:'&&!u.username&&!u.password&&!u.search&&!u.hash;}catch{return false;}})();
@@ -39,6 +39,7 @@ function create({section,form,input,submit,status,help,fetcher=root.fetch?.bind(
     confirmed=data.yaLoTenia===true?'Ya tenés el rol navideño en el servidor.':'¡Listo! El rol navideño ya fue asignado en Discord.';
     input.value='';pending=false;resetView();return;
    }
+   if(!data||typeof data!=='object'||typeof data.ok!=='boolean'){pending=false;resetView();message('El servicio de Discord todavía no está disponible. Tu premio queda guardado.','error');return;}
    const messages={400:'Revisá tu ID numérico e intentá otra vez.',403:'El rol todavía no está disponible para reclamar.',404:'Revisá tu ID y que ya seas parte del servidor de Discord.',429:'Hay muchas solicitudes. Esperá un momento y volvé a intentar.',503:'El canje automático todavía no está disponible. Tu regalo queda guardado.'};
    pending=false;resetView();message(messages[response.status]||'No se pudo confirmar la entrega del rol. Podés volver a intentarlo.','error');
   }catch{

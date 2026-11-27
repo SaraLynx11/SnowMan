@@ -29,7 +29,7 @@ async function testClient(){
  assert(!/localStorage|sessionStorage|innerHTML|DISCORD_TOKEN|GUILD_ID|ROLE_ID/.test(source));
 }
 async function testServer(){
- const handler=require('../server/discord/api/reclamar.js'),names=['DISCORD_TOKEN','GUILD_ID','ROLE_ID','DISCORD_CLAIMS_ENABLED','ALLOWED_ORIGINS'];
+ const handler=require('../api/reclamar.js'),names=['DISCORD_TOKEN','GUILD_ID','ROLE_ID','DISCORD_CLAIMS_ENABLED','ALLOWED_ORIGINS'];
  const saved=Object.fromEntries(names.map(k=>[k,process.env[k]])),oldFetch=global.fetch,oldNow=Date.now,oldLog=console.log,oldError=console.error;
  let calls=[],memberHasRole=false;
  const request=(body={userId:'3'.repeat(18)},method='POST',origin='null')=>({method,headers:{origin,'content-type':'application/json'},body});
@@ -39,6 +39,7 @@ async function testServer(){
   global.fetch=async(url,o)=>{calls.push({url,o});assert.equal(o.headers.Authorization,'Bot TEST_ONLY_NOT_A_CREDENTIAL');if(o.method==='PUT'){memberHasRole=true;return {status:204,ok:true};}return {ok:true,status:200,json:async()=>({roles:memberHasRole?[process.env.ROLE_ID]:[]})};};
   Date.now=()=>Date.parse('2026-12-24T03:00:00Z');
   assert.equal((await invoke(request({},'OPTIONS'))).code,204);assert.equal(calls.length,0);
+  process.env.ALLOWED_ORIGINS='null,https://navidad2026-tau.vercel.app';const preflight=await invoke(request({},'OPTIONS','https://navidad2026-tau.vercel.app'));assert.equal(preflight.code,204);assert.equal(preflight.headers['Access-Control-Allow-Origin'],'https://navidad2026-tau.vercel.app');assert.equal(calls.length,0);process.env.ALLOWED_ORIGINS='null';
   assert.equal((await invoke(request())).code,503);process.env.DISCORD_CLAIMS_ENABLED='true';
   assert.equal((await invoke(request(undefined,'GET'))).code,405);
   const forbidden=await invoke(request(undefined,'POST','https://untrusted.invalid'));assert.equal(forbidden.code,403);assert(!forbidden.headers['Access-Control-Allow-Origin']);

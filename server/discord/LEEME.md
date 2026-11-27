@@ -1,6 +1,10 @@
+# Estado actual
+
+La URL pública ya está configurada en el formulario. Para este dominio, publicar la raíz del proyecto completo usando `vercel.json` y `api/reclamar.js`; ver `../../docs/CONECTAR-VERCEL.md`. No se ha realizado un despliegue desde esta sesión.
+
 # Integración de Discord preparada
 
-No se publicó nada ni se configuraron credenciales. El HTML se entrega con el canje automático desactivado. La página, imágenes, canciones, álbum y minijuegos siguen en un único HTML descargable.
+No se publicó nada ni se configuraron credenciales. El formulario local está habilitado; el canje real requiere que la función esté publicada y activada en el alojamiento. La página, imágenes, canciones, álbum y minijuegos siguen en un único HTML descargable.
 
 La asignación del rol se ejecuta en esta función de servidor, no en el HTML. Para asignar un rol se necesita el permiso `MANAGE_ROLES`; el rol del bot debe estar por encima del rol que entregará. Referencias oficiales: [asignar un rol](https://docs.discord.com/developers/resources/guild#add-guild-member-role) y [jerarquía de permisos](https://docs.discord.com/developers/topics/permissions#permission-hierarchy).
 
@@ -14,7 +18,7 @@ Los tres archivos suministrados en la carpeta original no se modificaron. `lib/a
 2. Configurar únicamente en el alojamiento las variables `DISCORD_TOKEN`, `GUILD_ID` y `ROLE_ID`. El archivo `.env.example` tiene los nombres y valores vacíos; no contiene ninguna credencial ni ID.
 3. Mantener `ALLOWED_ORIGINS=null` si los visitantes abren el HTML descargado. Si se usa además un sitio web, añadir su origen exacto separado por comas. CORS no sustituye a la autenticación.
 4. Activar `DISCORD_CLAIMS_ENABLED=true` solo al tener configurado el rol del evento. La función seguirá bloqueada hasta el **24 de diciembre de 2026 a las 00:00 de Argentina**. No recibe ni confía en fechas o roles enviados desde la página.
-5. Poner únicamente la **URL pública HTTPS de la función** en `js/discord/claim.js`, propiedad `endpoint`, y autorizar esa misma URL en `connect-src` dentro de la política de seguridad de `index.html`. Esta versión no necesita reconstrucción. No se colocan allí tokens ni IDs fijos.
+5. La dirección ya configurada es `https://navidad2026-tau.vercel.app/api/reclamar`. Para usar otra dirección, poner únicamente la **URL pública HTTPS de la función** en `js/discord/claim.js`, propiedad `endpoint`, y autorizar esa misma URL en `connect-src` dentro de la política de seguridad de `index.html`. Esta versión no necesita reconstrucción. No se colocan allí tokens ni IDs fijos.
 
 Para los visitantes se sigue compartiendo la carpeta pública con `index.html`, `css`, `js` y `assets`. Reclamar el rol requerirá Internet. La URL de la función será visible en el código y en las solicitudes, por lo que no debe contener contraseñas ni claves.
 
