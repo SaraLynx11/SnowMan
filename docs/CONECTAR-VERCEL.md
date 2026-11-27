@@ -12,7 +12,9 @@ Al revisar el sitio, la página cargaba pero `/api/reclamar` devolvía 404. Los 
 4. Abrir https://navidad2026-tau.vercel.app/api/reclamar en una pestaña. Una función bien publicada responde **405, Método no permitido**, porque esa apertura hace GET y el canje requiere POST. No debería devolver 404. Esta comprobación no asigna roles.
 5. Recargar la página publicada. El campo y el botón del rol navideño estarán habilitados. Solo se envía una solicitud al pulsar Asignar mi rol.
 
-La función del servidor conserva la fecha del **24 de diciembre de 2026 a las 00:00 de Argentina** para entregar roles reales. Abrir el regalo en el modo de prueba de la página no cambia esa fecha del servidor.
+El canje anticipado está habilitado temporalmente para probar la entrega real del rol antes del **24 de diciembre de 2026**. Subir este cambio y hacer un Redeploy para aplicarlo en Vercel; mantener `DISCORD_CLAIMS_ENABLED=true` y las variables privadas del bot configuradas allí. No hace falta agregar otra variable de entorno.
+
+Para restaurar el bloqueo del 24 de diciembre a las 00:00 de Argentina, cambiar `ALLOW_EARLY_CLAIMS_FOR_TESTING` a `false` en `server/discord/api/reclamar.js` y volver a desplegar. El modo de prueba de la página y esta opción del servidor son independientes.
 
 Si se usa Live Server para reclamar, agregar su origen exacto a `ALLOWED_ORIGINS`. El servidor local de este proyecto muestra la página; la API del bot se ejecuta en Vercel.
 

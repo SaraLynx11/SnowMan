@@ -37,19 +37,19 @@ async function testServer(){
  try{
   console.log=()=>{};console.error=()=>{};process.env.DISCORD_TOKEN='TEST_ONLY_NOT_A_CREDENTIAL';process.env.GUILD_ID='1'.repeat(18);process.env.ROLE_ID='2'.repeat(18);process.env.ALLOWED_ORIGINS='null';process.env.DISCORD_CLAIMS_ENABLED='false';
   global.fetch=async(url,o)=>{calls.push({url,o});assert.equal(o.headers.Authorization,'Bot TEST_ONLY_NOT_A_CREDENTIAL');if(o.method==='PUT'){memberHasRole=true;return {status:204,ok:true};}return {ok:true,status:200,json:async()=>({roles:memberHasRole?[process.env.ROLE_ID]:[]})};};
-  Date.now=()=>Date.parse('2026-12-24T03:00:00Z');
+  Date.now=()=>Date.parse('2026-11-27T15:00:00Z');
   assert.equal((await invoke(request({},'OPTIONS'))).code,204);assert.equal(calls.length,0);
   process.env.ALLOWED_ORIGINS='null,https://navidad2026-tau.vercel.app';const preflight=await invoke(request({},'OPTIONS','https://navidad2026-tau.vercel.app'));assert.equal(preflight.code,204);assert.equal(preflight.headers['Access-Control-Allow-Origin'],'https://navidad2026-tau.vercel.app');assert.equal(calls.length,0);process.env.ALLOWED_ORIGINS='null';
   assert.equal((await invoke(request())).code,503);process.env.DISCORD_CLAIMS_ENABLED='true';
   assert.equal((await invoke(request(undefined,'GET'))).code,405);
   const forbidden=await invoke(request(undefined,'POST','https://untrusted.invalid'));assert.equal(forbidden.code,403);assert(!forbidden.headers['Access-Control-Allow-Origin']);
-  Date.now=()=>Date.parse('2026-12-24T02:59:59.999Z');assert.equal((await invoke(request())).code,403);assert.equal(calls.length,0);
-  Date.now=()=>Date.parse('2026-12-24T03:00:00Z');
+  const token=process.env.DISCORD_TOKEN;delete process.env.DISCORD_TOKEN;assert.equal((await invoke(request())).code,503);assert.equal(calls.length,0);process.env.DISCORD_TOKEN=token;
   for(const body of [{userId:123},{userId:'x'.repeat(18)},{userId:'3'.repeat(18),roleId:'4'.repeat(18)},['3'.repeat(18)],'bad json'])assert.equal((await invoke(request(body))).code,400);
   assert.equal(calls.length,0);const done=await invoke(request());assert.equal(done.code,200);assert.equal(done.body.ok,true);assert.equal(done.headers['Access-Control-Allow-Origin'],'null');assert.equal(calls.length,2);
   assert(calls[1].url.endsWith('/members/'+('3'.repeat(18))+'/roles/'+process.env.ROLE_ID));
+  Date.now=()=>Date.parse('2026-12-24T03:00:00Z');
   const duplicate=await invoke(request());assert.equal(duplicate.body.yaLoTenia,true);assert.equal(calls.length,3);
   assert(!JSON.stringify(done.body).includes(process.env.DISCORD_TOKEN));assert(!JSON.stringify(done.body).includes(process.env.GUILD_ID));assert(!JSON.stringify(done.body).includes(process.env.ROLE_ID));
  }finally{global.fetch=oldFetch;Date.now=oldNow;console.log=oldLog;console.error=oldError;for(const key of names){if(saved[key]===undefined)delete process.env[key];else process.env[key]=saved[key];}}
 }
-module.exports=(async()=>{await testClient();await testServer();await flush();console.log('PASS: disabled setup sends nothing; exact ID strings; validation; duplicate clicks; confirmed JSON success only; safe errors; timeout and cancellation; no client secrets/storage; server activation, CORS and Argentine date gate; fixed role and idempotent assignment. All Discord calls mocked.');})();
+module.exports=(async()=>{await testClient();await testServer();await flush();console.log('PASS: disabled setup sends nothing; exact ID strings; validation; duplicate clicks; confirmed JSON success only; safe errors; timeout and cancellation; no client secrets/storage; server activation, CORS and required configuration; early test claims before December 24; fixed role and idempotent assignment. All Discord calls mocked.');})();
