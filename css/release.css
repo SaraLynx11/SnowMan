@@ -1,0 +1,49 @@
+/* Release navigation: one set of controls, shared by desktop and mobile. */
+.nav-actions{display:flex;gap:8px;align-items:flex-start}
+.nav-toggle{display:none}
+#wishActions{position:fixed;right:max(24px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));pointer-events:none}
+#wishActions .wish-tree-action{position:relative;left:auto;top:auto;transform:none;pointer-events:auto;min-height:52px;font-size:1rem}
+#wishActions .wish-tree-action>span{font-size:1.15rem}#wishActions .wish-tree-action small{font-size:.75rem}
+button.gift.is-locked:not(.gift-main){cursor:pointer;filter:brightness(.78) saturate(.75) drop-shadow(1px 3px 2px #130c1460)}
+button.gift.is-locked:not(.gift-main):hover{filter:brightness(.95) drop-shadow(0 0 6px #ffe8ae66)}
+@media(max-width:1000px){
+ .bottom-bar,body[data-scene]:not([data-scene='0']) .bottom-bar{top:auto;bottom:max(12px,env(safe-area-inset-bottom));left:max(12px,env(safe-area-inset-left));right:12px;pointer-events:none}
+ .bottom-bar .audio-controls,body[data-scene]:not([data-scene='0']) .bottom-bar .audio-controls{position:relative;flex:none;width:44px;height:44px;min-width:0;gap:0;padding:0;background:none;border:0;border-radius:50%;pointer-events:auto;backdrop-filter:none}
+ .audio-controls .music-toggle{display:grid;width:44px;height:44px;background:#0b1830e6;touch-action:manipulation}
+ .audio-controls .music-panel{position:absolute;left:0;bottom:54px;width:min(280px,calc(100vw - 24px));padding:12px;gap:10px;border:1px solid #f7dfb545;border-radius:12px;background:#0b1830f5;box-shadow:0 8px 24px #0005}
+ .audio-controls:not(.is-expanded) .music-panel{display:none}
+ .audio-controls .music-panel .icon-button{flex:none;width:44px;height:44px}
+ .audio-details{overflow:hidden}.audio-controls .small-label{font-size:.65rem;letter-spacing:.03em}.scene-volume input{width:92px;min-width:40px}
+ .hud .hud-right{display:block;flex:none;max-width:none;position:relative}
+ .hud .nav-toggle{display:grid;place-items:center;min-width:46px;min-height:46px;padding:10px;touch-action:manipulation}
+ .nav-toggle svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;pointer-events:none}
+ .hud .nav-actions{position:absolute;right:0;top:56px;display:flex;flex-direction:column;gap:8px;width:min(300px,calc(100vw - 24px));max-height:calc(100dvh - 90px - env(safe-area-inset-top) - env(safe-area-inset-bottom));padding:12px;overflow-y:auto;overscroll-behavior:contain;border:1px solid #f3d89f77;border-radius:12px;background:#0e2035f5;box-shadow:0 10px 35px #0008;pointer-events:auto}
+ .hud .nav-actions[hidden]{display:none}
+ .hud .nav-actions .glass{width:100%;min-height:48px;justify-content:flex-start;gap:12px;padding:12px;text-align:left;font-size:1rem}
+ .hud .nav-actions .collection-toggle span{font-size:1rem}.hud .nav-actions .collection-toggle b{display:block;font-size:.85rem;margin-left:auto}
+ .hud .nav-actions .collection-toggle svg{display:block;flex:none;width:22px;height:22px}
+ #wishActions{position:static;width:100%;pointer-events:auto}#wishActions .wish-tree-action{width:100%;min-height:56px;padding:12px;text-align:left;white-space:normal}
+ #wishActions .wish-tree-action>span{font-size:1rem}#wishActions .wish-tree-action small{font-size:.8rem}
+ .wordmark,body[data-scene]:not([data-scene='0']) .wordmark{top:70px;pointer-events:none}
+ .wordmark h1{font-size:clamp(1.15rem,4.5vw,1.7rem)}
+ .collection{top:72px;bottom:max(76px,env(safe-area-inset-bottom));width:min(380px,calc(100vw - 20px))}
+ dialog{width:calc(100vw - 16px);max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow-wrap:anywhere}
+ .name-dialog input,.discord-claim input,#wishText{font-size:16px}
+ .houses-dialog #houseList{grid-template-columns:repeat(2,minmax(0,1fr))}.house-card{min-width:0}.house-card span{font-size:.9rem}
+ #gameDialog[open]{max-width:calc(100vw - 12px);padding-inline:12px}
+ #gameArea{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;touch-action:pan-y}
+ #gameDialog .n4g-status{font-size:.88rem}#gameDialog .n4g-instruction{font-size:.88rem!important}
+ #gameDialog .n4g-memory{grid-template-columns:repeat(var(--memory-cols,4),minmax(0,1fr))}
+ #gameDialog .n4g-card{height:clamp(40px,calc((100dvh - 340px)/var(--memory-rows,3)),78px);min-width:0}
+ #gameDialog .n4g-number,#gameDialog .n4g-odd{height:clamp(40px,calc((100dvh - 340px)/4),70px);min-width:0}
+ #gameDialog .n4g-sequence-pad{height:clamp(48px,calc((100dvh - 330px)/2),100px);min-width:0}
+ #gameDialog .n4g-arena,#gameDialog .n4a-arena,#gameDialog .winter-game .n4a-arena{height:clamp(150px,calc(100dvh - 355px),340px);width:100%;max-width:100%}
+ #gameDialog .game-actions{flex-wrap:wrap}#gameDialog .game-actions button{min-height:44px}
+ .arcade-heading{flex-wrap:wrap}.arcade-heading h2{font-size:1.6rem}.arcade-intro{font-size:.9rem!important}.arcade-card p{font-size:.8rem}
+ #wishDialog .wish-letter{padding-inline:34px}#wishDialog .wish-picker summary{font-size:.85rem}#wishDialog .wish-choice{font-size:.65rem}
+}
+@media(max-width:360px){.houses-dialog #houseList{grid-template-columns:1fr}.album-header{flex-wrap:wrap}.arcade-games{grid-template-columns:1fr 1fr}.arcade-card h3{font-size:.9rem}}
+@media(max-height:500px) and (min-width:640px){
+ #gameDialog .n4g-arena,#gameDialog .n4a-arena,#gameDialog .winter-game .n4a-arena{height:clamp(126px,calc(100dvh - 165px),240px)}
+ .wordmark{display:none}
+}

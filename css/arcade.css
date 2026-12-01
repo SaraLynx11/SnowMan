@@ -1,0 +1,68 @@
+/* One atlas shared by the arcade, cards and role celebration. */
+.game-sprite{display:inline-block;flex:none;width:64px;height:64px;background-image:url('../assets/images/arcade/christmas-atlas.png');background-size:400% 200%;background-position:var(--sprite-x,0%) var(--sprite-y,0%);background-repeat:no-repeat;image-rendering:pixelated;pointer-events:none;vertical-align:middle}
+.n4g-target .game-sprite,.n4g-card .game-sprite,.n4g-number .game-sprite,.n4g-odd .game-sprite{display:block;width:100%;height:100%}
+.n4g-card .game-sprite{opacity:0;transform:scale(.9);transition:opacity .08s,transform .1s}
+.n4g-card.is-flipped .game-sprite,.n4g-card.is-matched .game-sprite{opacity:1;transform:scale(1)}
+.n4g-sequence-pad .game-sprite{width:auto;height:100%;aspect-ratio:1;max-width:100%}
+.n4g-number .game-sprite{position:absolute;inset:10%;width:80%;height:80%;opacity:.25}
+.n4g-memory{grid-template-columns:repeat(var(--memory-cols,4),minmax(0,1fr))}
+.n4g-number-grid{grid-template-columns:repeat(var(--number-cols,4),minmax(0,1fr))}
+.n4g-odd-grid{grid-template-columns:repeat(var(--odd-cols,3),minmax(0,1fr))}
+.n4g-card,.n4g-sequence-pad,.n4g-number,.n4g-odd{background:linear-gradient(150deg,#254453,#102b37);border-color:#b6ddd069;box-shadow:inset 0 0 16px #b6eae609}
+.n4g-card:before{border-color:#cfece82a}.n4g-card-back{color:#b7dace}
+.n4g-sequence-pad:nth-child(2){background:linear-gradient(145deg,#55344f,#252b3d)}.n4g-sequence-pad:nth-child(3){background:linear-gradient(145deg,#5d4034,#292e36)}.n4g-sequence-pad:nth-child(4){background:linear-gradient(145deg,#394a37,#192e38)}
+.n4g-sequence-pad.is-lit{background:#a2884d;border-color:#fff0bc;box-shadow:inset 0 0 26px #fbd48060,0 0 14px #ffdc884d}
+.n4g-arena,.n4a-arena{background:radial-gradient(ellipse at 50% 0,#1c4955,#102434 76%);border-color:#a7d6d56b;box-shadow:inset 0 0 24px #050e1e60}
+.n4a-start{border-color:#f4d89b;max-width:calc(100% - 24px);font-size:.84rem;white-space:normal}
+.game-level-clear{padding:18px 12px 25px;text-align:center;background:radial-gradient(ellipse,#274d4b,#13293b);border:1px solid #d5c49455;border-radius:12px}
+.game-level-clear>.game-sprite{width:96px;height:96px}.game-level-clear h3{font:400 1.6rem Georgia;margin:10px 0}.game-level-clear p{margin:8px 0}.game-level-clear button{min-height:44px}
+.arcade-dialog{width:940px;max-width:calc(100vw - 28px);text-align:left;padding:28px;background:radial-gradient(ellipse at 90% 0,#35564a,#102a36 65%,#101c30);border-color:#bad7b877}
+.arcade-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-right:25px}.arcade-heading h2{font-size:2.2rem;margin:6px 0}.arcade-heading p{font:.78rem system-ui;margin:0;color:#b9d8d0}
+.arcade-total{border:1px solid #dbc69c66;border-radius:10px;padding:10px 18px;text-align:center;background:#ecdbab08}.arcade-total span{display:block;font:.7rem system-ui;color:#e0d1ae}.arcade-total strong{font:400 2rem Georgia;color:#ffe0a3;display:block;margin-top:3px;font-variant-numeric:tabular-nums}
+.arcade-intro{font:.84rem/1.5 system-ui!important;color:#c4d9d5!important;margin:18px 0!important;max-width:650px}
+.arcade-games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.arcade-card{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;padding:18px 12px 14px;background:linear-gradient(150deg,#31504a88,#0d203250);border:1px solid #b1d6c84d;border-radius:12px;transition:transform .16s,border-color .16s,background .16s;position:relative;overflow:hidden}
+.arcade-card:enabled:hover{transform:translateY(-3px);border-color:#eed49d;background:#385c5470}.arcade-card>.game-sprite{width:78px;height:78px;filter:drop-shadow(0 5px 6px #0003)}
+.arcade-card h3{font:400 1.13rem/1.2 Georgia;color:#f4e5c2;margin:10px 0 6px}.arcade-card p{font:.71rem/1.4 system-ui;color:#b9ccc9;margin:0 0 12px}.arcade-play{display:block;margin-top:auto;border:1px solid #ddc18a66;padding:7px 16px;border-radius:20px;font:.72rem system-ui;color:#f7d99d}
+.arcade-card.is-locked{opacity:.53;background:#07172670}.arcade-card.is-locked>.game-sprite{filter:grayscale(1);opacity:.55}.arcade-card.is-locked .arcade-play{color:#b0c1c4;border-color:#a0c4c733}
+.winter-preview{display:flex;align-items:center;justify-content:center;gap:6px;min-height:0;font:.76rem/1.3 system-ui;color:#f4dfad;margin:0 0 7px}.winter-preview:empty{display:none}.winter-preview>.game-sprite{width:34px;height:34px}
+.shuffle-deck{position:absolute;inset:20px 4px 20px;z-index:1}
+.shuffle-card{position:absolute;left:0;top:12%;height:76%;padding:3px;border:1px solid #f3db9e8c;border-radius:9px;background:linear-gradient(145deg,#3b675f,#142f42);box-shadow:0 7px 12px #0005;transition:transform var(--shuffle-speed,400ms) cubic-bezier(.3,.1,.25,1);will-change:transform;touch-action:manipulation}
+.shuffle-card .game-sprite{width:100%;height:auto;aspect-ratio:1}.shuffle-back{display:none;position:absolute;inset:7px;border:1px solid #e4d2a74a;border-radius:6px;place-items:center;background:repeating-linear-gradient(45deg,#e7daaf06 0 3px,transparent 3px 9px);color:#f2d397;font:italic 1.6rem Georgia}
+.shuffle-card.is-covered .game-sprite{visibility:hidden}.shuffle-card.is-covered .shuffle-back{display:grid}.shuffle-card:enabled:hover{border-color:#fff0c6}
+.winter-mode-8 .n4a-arena{touch-action:manipulation}.winter-mode-9 .n4a-arena,.winter-mode-10 .n4a-arena{touch-action:none}
+.winter-game .n4a-caption{min-height:2.6em}
+/* Brighter, staggered glints every eight seconds, with no extra timers. */
+.card-secret svg{width:30px;height:30px;filter:drop-shadow(0 0 4px #fff6ce) drop-shadow(0 0 10px #ffd879);animation:cardGlimpseArcade 8s ease-in-out infinite;animation-delay:var(--glint-offset,0s)}
+.card-secret:before{background:radial-gradient(ellipse,#ffdf9a70,transparent 70%)}
+@keyframes cardGlimpseArcade{0%,66%,100%{opacity:0;transform:translate(-50%,-50%) scale(.3)}74%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}79%{opacity:.3;transform:translate(-50%,-50%) scale(.6)}84%{opacity:.9;transform:translate(-50%,-50%) scale(.95)}91%{opacity:0}}
+.card-secret[data-collected=true] svg{filter:drop-shadow(0 0 4px #d8eced);animation-duration:12s}
+/* The popover shares the browser's top layer with the prize dialog. */
+#celebration[popover]{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:none;color:#fff0c5;pointer-events:none;overflow:hidden}
+.christmas-confetti{position:absolute;left:var(--rain-x);top:-74px;width:clamp(18px,var(--size),8vw);height:clamp(18px,var(--size),8vw);animation:christmasRain var(--flight) linear var(--delay) both;will-change:transform,opacity;filter:drop-shadow(0 2px 4px #0004)}
+@keyframes christmasRain{0%{opacity:0;transform:translate3d(-50%,0,0) rotate(var(--start-turn))}8%{opacity:.92}86%{opacity:.92}100%{opacity:0;transform:translate3d(var(--drift),calc(100dvh + 150px),0) rotate(var(--turn))}}
+.christmas-sparkle{position:absolute;left:var(--spark-x);top:var(--spark-y);width:var(--spark-size);height:var(--spark-size);border-radius:50%;color:var(--spark-color);background:currentColor;box-shadow:0 0 5px 1px currentColor;opacity:0;animation:christmasTwinkle 2.3s ease-in-out var(--spark-delay) infinite;pointer-events:none}
+.christmas-sparkle.is-flare{width:15px;height:15px;border-radius:0;background:none;box-shadow:none;filter:drop-shadow(0 0 5px currentColor)}
+.christmas-sparkle.is-flare:before{content:'';position:absolute;inset:0;background:currentColor;clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%)}
+@keyframes christmasTwinkle{0%,40%,100%{opacity:0;transform:scale(.4)}56%{opacity:1;transform:scale(1.15)}76%{opacity:.25;transform:scale(.8)}}
+.role-celebration-title{position:absolute;top:13%;left:12px;right:12px;text-align:center;font:400 clamp(1.4rem,4vw,2.8rem)/1.2 Georgia;color:#fff0bd;text-shadow:0 2px 20px #142c41,0 0 25px #ddbc6f;animation:roleBanner 4.5s both}
+@keyframes roleBanner{0%,100%{opacity:0;transform:translateY(15px) scale(.94)}15%,75%{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:1000px){.wordmark{max-width:360px}.hud-right .glass{padding:11px}.hud-right{gap:6px}}
+@media(max-width:800px){
+ .hud-right .glass{padding:8px 7px;gap:4px}.hud-right .collection-toggle span{font-size:.67rem}.hud-left .glass{max-width:76px;padding:8px 6px;font-size:.64rem}.hud-right{gap:4px}.hud{gap:4px}
+ .arcade-dialog{padding:30px 14px 15px;max-width:calc(100vw - 16px)}.arcade-heading{gap:10px;padding-right:14px}.arcade-heading h2{font-size:1.7rem}.arcade-total{padding:8px 10px}.arcade-total strong{font-size:1.6rem}.arcade-total span{font-size:.61rem}.arcade-games{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.arcade-card{padding:12px 8px}.arcade-card>.game-sprite{width:60px;height:60px}.arcade-card h3{font-size:1rem}.arcade-card p{font-size:.64rem}.arcade-intro{font-size:.75rem!important}
+ #gameDialog .n4g-card{height:clamp(44px,calc((100dvh - 320px)/var(--memory-rows,3)),86px)}
+ #gameDialog .n4g-number{height:clamp(38px,calc((100dvh - 320px)/4),72px)}
+ #gameDialog .n4g-odd{height:clamp(40px,calc((100dvh - 320px)/4),78px)}
+ #gameDialog .winter-game .n4a-arena{height:clamp(140px,calc(100dvh - 365px),280px)}
+ .winter-preview{font-size:.68rem}.winter-preview>.game-sprite{width:28px;height:28px}.winter-game .n4a-caption{font-size:.7rem!important}
+}
+@media(max-width:520px){.hud-right .collection-toggle b{display:none}.hud-left{flex:none}.hud-right{flex:0 1 auto}.hud-right .collection-toggle span{font-size:.63rem}.hud-right .glass{padding:8px 6px}.arcade-card h3{font-size:.92rem}}
+@media(min-width:640px) and (max-height:500px){
+ #gameDialog .winter-game{height:clamp(130px,calc(100dvh - 178px),240px);min-height:0;grid-template-rows:auto auto auto auto minmax(0,1fr) auto}
+ #gameDialog .winter-preview{grid-column:1;grid-row:4;justify-content:flex-start}
+ #gameDialog .winter-game .n4a-arena{grid-column:2;grid-row:1 / 7;height:clamp(130px,calc(100dvh - 178px),240px)}
+ #gameDialog .winter-game .n4a-caption{grid-row:6}
+}
+@media(prefers-reduced-motion:reduce){.card-secret svg{animation:none!important;opacity:.65}.christmas-confetti,.christmas-sparkle,.role-celebration-title{animation:none}.shuffle-card{transition:none}.arcade-card{transition:none}}
+.no-motion .card-secret svg{animation:none!important;opacity:.65}

@@ -2,10 +2,10 @@
 (function (root) {
 'use strict';
 
-// Change only modoPrueba to false for the date-restricted edition.
+// Published edition: saved preferences cannot bypass the calendar.
 const CONFIG = Object.freeze({
-  modoPrueba: true,
-  especialDisponibleEnPrueba: true,
+  modoPrueba: false,
+  especialDisponibleEnPrueba: false,
   zonaHoraria: 'America/Argentina/Buenos_Aires',
   inicio: '2026-12-01',
   aperturaEspecial: '2026-12-24T00:00:00-03:00'
@@ -34,7 +34,7 @@ const specialTicket = Object.freeze({id:'special-0', kind:'special'});
 const tickets = new Map([...pool, specialTicket].map(ticket => [ticket.id,ticket]));
 const TOTAL_GIFTS = pool.length + 1, SPECIAL_BOX = TOTAL_GIFTS;
 const MINIGAME_BOXES = Object.freeze([1,3,5,6,8,10,11,13,15,16,18,20,21,22,24]);
-function minigameFor(box) { const index=MINIGAME_BOXES.indexOf(box); return index<0?null:index%8; }
+function minigameFor(box) { const index=MINIGAME_BOXES.indexOf(box); return index<0?null:index%11; }
 function normalizeName(value) {
   if(typeof value!=='string')return '';
   const name=value.normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g,'').replace(/\s+/g,' ').trim();
@@ -103,6 +103,7 @@ function remaining(state) {
   return pool.filter(ticket => !used.has(ticket.id));
 }
 function gate(state, box, now = new Date(), test = CONFIG.modoPrueba) {
+  test = CONFIG.modoPrueba && test;
   if (houseFor(box) === null) return 'invalid';
   const date = validDate(now);
   if (!date) return 'invalidDate';

@@ -183,6 +183,10 @@ body[data-scene]:not([data-scene='0']) .audio-controls{min-width:0;padding:5px 1
 .discord-claim details{margin-top:12px;font:.75rem/1.5 system-ui,sans-serif;color:#d3bd94}.discord-claim summary{cursor:pointer}.discord-claim details p{font:inherit!important;color:inherit!important;margin:8px 0 0!important}
 @media(max-width:560px){.discord-claim{padding:14px}.discord-claim h3{font-size:1.08rem}}
 
+/* Only visible footer controls receive input; the gap must pass through to the scene. */
+.bottom-bar{pointer-events:none}
+.bottom-bar .audio-controls,.bottom-bar .footer-actions{pointer-events:auto}
+
 /* Mobile camera: the entire wide scene must belong to the scrollable area.
    Centering an oversized child clips its left half before scrolling starts. */
 .music-toggle{display:none}

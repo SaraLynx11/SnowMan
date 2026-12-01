@@ -1,0 +1,52 @@
+/* Wishes belong to the photographed tree; all coordinates share its camera. */
+#wishLayer{position:absolute;inset:0;z-index:7;pointer-events:none}
+#wishLayer[hidden],#wishDialog [hidden]{display:none!important}
+.wish-ornament{position:absolute;left:var(--wish-x);top:var(--wish-y);width:3%;min-width:27px;max-width:62px;aspect-ratio:1;border:0;padding:0;background:none;transform:translate(-50%,-50%);pointer-events:auto;cursor:pointer;touch-action:pan-x;filter:drop-shadow(0 2px 2px #14281a99);transition:filter .15s,scale .15s}
+.wish-ornament:hover,.wish-ornament:focus-visible{scale:1.16;filter:drop-shadow(0 0 6px #fff0b8);outline:1px solid #fff3c166;border-radius:50%}
+.wish-ornament:before{content:'';position:absolute;left:50%;top:-14%;height:23%;width:1px;background:#e5c88baa}
+.wish-art{display:block;width:100%;height:auto;aspect-ratio:1;pointer-events:none}
+.wish-tree-action{position:absolute;left:59%;top:80%;transform:translateX(-50%);pointer-events:auto;padding:12px 20px;min-height:49px;border:1px solid #f5d79a99;border-radius:9px;background:linear-gradient(135deg,#1b3a3fef,#102d40ee);color:#fff0ce;box-shadow:0 5px 25px #11234466;text-align:center;white-space:nowrap}
+.wish-tree-action{z-index:2;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}.wish-tree-action *,.wish-tree-action:before,.wish-tree-action:after{pointer-events:none;user-select:none}
+.wish-tree-action>span{display:block;font:400 1.13rem Georgia}.wish-tree-action small{display:block;font:.6rem system-ui;color:#e1cfaa;margin-top:4px}.wish-tree-action:hover{border-color:#ffe8a8;box-shadow:0 0 23px #f9df9e44}
+#wishDialog{width:680px;max-width:calc(100vw - 14px);padding:10px 14px;border:0;background:none;box-shadow:none;overflow-x:hidden;overflow-y:auto;text-align:center;max-height:calc(100dvh - 18px)}
+.wish-letter{position:relative;isolation:isolate;color:#65472e;padding:37px 55px 30px;border:1px solid #b18b55;border-radius:7px;background:radial-gradient(ellipse at 10% 5%,#9b642520,transparent 55%),radial-gradient(ellipse at 90% 95%,#a0662027,transparent 45%),repeating-linear-gradient(0deg,#b88d4e05 0 1px,transparent 1px 4px),linear-gradient(95deg,#d6b67f,#f6e6bd 5%,#f4e4c1 50%,#e6c997 96%,#c49b61);box-shadow:inset 0 0 35px #9d71352b,0 15px 50px #07182b99}
+.wish-letter:before{content:'';position:absolute;inset:12px;border:1px solid #9e754544;border-radius:3px;pointer-events:none;z-index:-1}
+.wish-letter:after{content:'';position:absolute;top:9px;left:8%;right:8%;height:5px;border-radius:50%;background:repeating-linear-gradient(100deg,#456346 0 8px,#36523a 8px 14px,#d2a15f 14px 17px);opacity:.85;pointer-events:none}
+.wish-letter .close-dialog{color:#765239;top:17px;right:17px;z-index:3}
+.wish-kicker{display:block;font:.55rem system-ui;letter-spacing:.23em;color:#a1623e;padding:0 18px}
+#wishTitle{font:400 clamp(1.45rem,3vw,2rem)/1.15 Georgia;color:#72492e;margin:12px 0 23px}
+.wish-border{position:absolute;inset:18px 25px;pointer-events:none;z-index:2}
+.wish-border-art{position:absolute;left:var(--edge);top:var(--edge-y);width:49px;max-width:none;height:49px;transform:translate(-50%,-50%) rotate(var(--tilt));filter:drop-shadow(0 2px 2px #8b623329)}
+.wish-picker{margin-bottom:14px;border:1px solid #b28c5b55;border-radius:7px;padding:10px;background:#fff5d833;text-align:left}
+.wish-picker summary{font:.76rem/1.4 system-ui;color:#785331;cursor:pointer;min-height:26px}
+.wish-palette{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-top:9px}
+.wish-choice{border:1px solid #b48e5b44;background:#fff9e666;border-radius:6px;padding:4px 2px;color:#765235;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;font:.53rem/1.15 system-ui}
+.wish-choice>.wish-art,.wish-choice-placeholder{width:58px;height:58px;max-width:100%;display:block}
+.wish-choice[aria-pressed=true]{border-color:#ad6338;background:#e8c58b;box-shadow:inset 0 0 0 1px #ae734633}.wish-choice:hover{border-color:#8a5e33}
+.wish-selected{width:60px;margin:5px auto 8px}
+#wishForm>label{display:block;text-align:left;font:italic 1.2rem Georgia;margin:8px 0;color:#815437}
+#wishText{resize:vertical;display:block;width:100%;min-height:145px;padding:13px 12px;border:1px solid #b7976355;border-radius:5px;color:#5f412b;background:repeating-linear-gradient(transparent 0 28px,#96714928 28px 29px),#fff5d433;font:16px/29px Georgia;outline-color:#a57845}
+.wish-counter{display:block;text-align:right;font:.57rem system-ui;color:#9b7850;margin-top:5px}
+.wish-primary,.wish-secondary{border-radius:6px;min-height:42px;padding:11px 19px;font:.78rem system-ui;border:1px solid #a36d3f;margin-top:15px}
+.wish-primary{background:linear-gradient(130deg,#9e5133,#773e2e);color:#fff1d1;box-shadow:0 3px 8px #79502b28}.wish-secondary{background:#fff2ce77;color:#765132}
+.wish-local-note{font:.61rem/1.4 system-ui!important;color:#97724c!important;margin:12px 0 0!important}
+.wish-read-art{width:100px;margin:4px auto 15px}.wish-message{white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;font:1.12rem/1.9 Georgia!important;color:#654329!important;min-height:160px;margin:0!important;padding:15px 4px;background:repeating-linear-gradient(transparent 0 33px,#a07d4320 33px 34px)}
+.wish-signature{font:italic 1rem/1.5 Georgia!important;color:#a07144!important;text-align:right;margin:23px 0 4px!important}
+.wish-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.wish-remove{border:0;background:none;color:#9e7150;font:.65rem system-ui;min-height:38px;padding:10px 6px;margin-top:13px}
+.wish-status{font:.73rem/1.5 system-ui!important;color:#795231!important;margin:14px 0 0!important;overflow-wrap:anywhere}.wish-status:empty{display:none}
+/* The transparent outer dialog leaves a real gap beside its framed panel. */
+#prizeDialog{width:802px;max-width:calc(100vw - 16px);padding:0 126px;border:0;background:none;box-shadow:none;overflow:visible;max-height:calc(100dvh - 24px)}
+#prizeDialog .prize-panel{position:relative;z-index:1;isolation:isolate;max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;padding:40px 30px 28px;border:1px solid #dfbc7a99;border-radius:14px;background:radial-gradient(ellipse at 50% 0,#3c3230,#152033 75%);box-shadow:0 20px 65px #0009;scrollbar-width:thin}
+#prizeDialog.special .prize-panel{border-color:#ffdc90;box-shadow:0 0 50px #ffd37729,0 20px 65px #0009}
+#prizeDialog .prize-candy{top:32%;width:110px;height:176px;z-index:0;animation:none;scale:none;opacity:1}
+#prizeDialog .prize-candy-left{left:0;right:auto;transform:translateY(-50%) rotate(-24deg)}
+#prizeDialog .prize-candy-right{right:0;left:auto;transform:translateY(-50%) scaleX(-1) rotate(-24deg)}
+#prizeDialog.special #prizeGlow:before{inset:0;background:radial-gradient(ellipse at 25% 20%,#ffe1a323,transparent 65%),radial-gradient(ellipse at 80% 60%,#d3eaff16,transparent 65%);animation:prizeAmbient 6s ease-in-out infinite alternate}
+@keyframes prizeAmbient{from{opacity:.45;transform:scale(1)}to{opacity:1;transform:scale(1.04)}}
+#prizeDialog #prizeImage{max-width:100%}
+.cookie-icing-colors{flex-wrap:wrap}.cookie-icing-color{background:radial-gradient(circle at 31% 24%,#ffffffef 0 5%,#ffffff75 8%,transparent 35%),var(--icing-color);box-shadow:inset 0 1px 3px #fff9,inset 0 -3px 4px #452d4940,0 2px 5px #623b3c22}
+@media(max-width:600px){
+ #prizeDialog{padding-inline:48px;max-width:calc(100vw - 8px)}#prizeDialog .prize-panel{padding:36px 15px 20px}#prizeDialog .prize-candy{width:46px;height:102px;top:30%}#prizeDialog .prize-candy-left{left:-5px}#prizeDialog .prize-candy-right{right:-5px}#prizeDialog #prizeTitle{font-size:1.35rem;margin-inline:0}
+ #wishDialog{padding:7px 5px;max-width:calc(100vw - 8px)}.wish-letter{padding:32px 33px 24px}.wish-border{inset:22px 15px}.wish-border-art{width:31px;height:31px}.wish-letter .close-dialog{right:6px;top:8px}.wish-kicker{font-size:.45rem;letter-spacing:.13em;padding:0 10px}#wishTitle{font-size:1.4rem;margin-bottom:17px}.wish-palette{gap:4px}.wish-choice{font-size:.46rem}.wish-choice>.wish-art,.wish-choice-placeholder{width:43px;height:43px}.wish-picker{padding:7px}.wish-picker summary{font-size:.68rem}.wish-message{font-size:1rem!important;line-height:1.9!important}.wish-tree-action{padding:10px 15px}.wish-tree-action>span{font-size:1rem}.wish-tree-action small{font-size:.54rem}.wish-read-art{width:80px}.wish-primary,.wish-secondary{font-size:.72rem;padding:10px 12px}
+}
+@media(prefers-reduced-motion:reduce){.wish-ornament{transition:none}}

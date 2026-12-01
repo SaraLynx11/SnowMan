@@ -1,10 +1,10 @@
 'use strict';
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const source=fs.readFileSync('js/reset.js','utf8'),root={};vm.runInNewContext(source,{window:root});
-const owned=['navidad4-2026-v5-test','navidad4-2026-v5-daily','navidad4-player-v1','navidad4-preferences-v3','navidad4-cards-v3','navidad4-audio-v3'];
+const owned=['navidad4-2026-v5-test','navidad4-2026-v5-daily','navidad4-player-v1','navidad4-preferences-v3','navidad4-cards-v3','navidad4-audio-v3','navidad4-minigames-v1','navidad4-cookies-v1','navidad4-wishes-v1'];
 const data=new Map(owned.map(key=>[key,'saved visitor data']));data.set('other-page-progress','keep');data.set('navidad3-collection','keep');
 assert.equal(root.Navidad4Reset.clear({removeItem:key=>data.delete(key)}),true);
 assert(owned.every(key=>!data.has(key)));assert.equal(data.get('other-page-progress'),'keep');assert.equal(data.get('navidad3-collection'),'keep');
 assert.equal(root.Navidad4Reset.clear({removeItem(){throw Error('Blocked storage');}}),false);
 assert(!/\.clear\s*\(/.test(source),'Never clear the browser storage of other pages');
-console.log('PASS: reset clears both gift collections, nickname, album, settings and music; unrelated page data preserved; denied storage handled.');
+console.log('PASS: reset clears gifts, nickname, album, cookie gallery and draft, wishes, settings and music; unrelated page data preserved; denied storage handled.');

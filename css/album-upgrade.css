@@ -1,0 +1,23 @@
+/* Local decorations share the existing transparent Christmas atlas. */
+.prize-candy{position:absolute;top:130px;width:78px;height:130px;z-index:0;opacity:.95;filter:drop-shadow(0 3px 4px #0007) drop-shadow(0 0 8px #ffcb7e44);animation:candyWelcome .3s ease-out both}
+.prize-candy-left{left:-5px;--candy-angle:-12deg}
+.prize-candy-right{right:-5px;--candy-angle:12deg;scale:-1 1}
+#prizeTitle,#prizeImage,#discordClaim,#collectBtn{position:relative;z-index:1}
+#prizeImage{max-width:calc(100% - 50px)}
+@keyframes candyWelcome{from{opacity:0;transform:translateY(12px) rotate(0)}to{opacity:.95;transform:translateY(0) rotate(var(--candy-angle))}}
+#worldSparkles{position:absolute;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+.scenery-glint{position:absolute;left:var(--sx);top:var(--sy);width:var(--spark-size);height:var(--spark-size);border-radius:50%;background:#fff7d7;box-shadow:0 0 5px 2px #ffe6ac88,0 0 13px #ffd98e66;opacity:0;animation:sceneryTwinkle 7s ease-in-out var(--spark-delay) infinite;will-change:opacity,transform}
+.scenery-glint:after{content:'';position:absolute;inset:-4px;background:#fff2bb;clip-path:polygon(50% 0,57% 43%,100% 50%,57% 57%,50% 100%,43% 57%,0 50%,43% 43%)}
+@keyframes sceneryTwinkle{0%,46%,70%,100%{opacity:0;transform:scale(.4)}53%{opacity:.9;transform:scale(1.25)}61%{opacity:.2;transform:scale(.6)}}
+body:has(dialog[open]) .scenery-glint{animation-play-state:paused}
+.card-secret svg{width:34px;height:34px;animation-duration:5s;filter:drop-shadow(0 0 5px #fff8d8) drop-shadow(0 0 13px #ffcf71)}
+.card-secret[data-collected=true] svg{animation-duration:9s}
+.album-tabs{justify-content:flex-start;scroll-padding-inline:8px;mask-image:linear-gradient(90deg,#000 97%,transparent)}
+.album-tab[data-complete=true]{border-color:#f7dd91;box-shadow:inset 0 -2px #e2bd67}
+.album-tab[data-complete=true]:after{content:'';display:inline-block;width:5px;height:5px;margin-left:7px;background:#ffe4a0;box-shadow:0 0 7px #ffe4a0;transform:rotate(45deg)}
+.album-dialog[data-category=avatar]{--accent:#427f92}.album-dialog[data-category=dragonball]{--accent:#a55b24}.album-dialog[data-category=onepiece]{--accent:#ab4f42}.album-dialog[data-category=pokemon]{--accent:#8f7531}.album-dialog[data-category=ghibli]{--accent:#567647}
+.is-collected .album-art:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,#fff8da66 48%,transparent 65%);transform:translateX(-130%);animation:albumShine 8s ease-in-out var(--card-shine-delay,0s) infinite}
+@keyframes albumShine{0%,75%,100%{opacity:0;transform:translateX(-130%)}78%{opacity:.9}89%{opacity:0;transform:translateX(130%)}}
+@media(max-width:600px){.prize-candy{width:51px;height:95px;top:130px}.prize-candy-left{left:-8px}.prize-candy-right{right:-8px}#prizeImage{max-width:calc(100% - 28px)}}
+@media(prefers-reduced-motion:reduce){.scenery-glint,.is-collected .album-art:after{animation:none;opacity:.3}.prize-candy{animation:none;transform:rotate(var(--candy-angle))}}
+.no-motion .scenery-glint{opacity:.25}.no-motion .prize-candy{transform:rotate(var(--candy-angle))}.no-motion .is-collected .album-art:after{display:none}

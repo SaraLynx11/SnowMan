@@ -3,7 +3,9 @@ const fs = require('node:fs'), vm = require('node:vm'), assert = require('node:a
 const source = fs.readFileSync('js/core.js','utf8');
 new vm.Script(source,{filename:'navidad4-core.js'});
 const context = vm.createContext({window:{}, crypto:require('node:crypto').webcrypto, Intl, Date, Uint32Array});
-vm.runInContext(source,context);
+// Exercise inventory permutations in an isolated test-only edition.
+const trialSource=source.replace('modoPrueba: false','modoPrueba: true').replace('especialDisponibleEnPrueba: false','especialDisponibleEnPrueba: true');
+vm.runInContext(trialSource,context);
 const r = context.window.Navidad4Core, at = value => new Date(value);
 const boundary = at('2026-12-24T03:00:00.000Z'), firstDay = at('2026-12-01T03:00:00.000Z');
 assert.equal(r.CONFIG.modoPrueba,true);
@@ -15,8 +17,8 @@ assert.equal(r.catalog.length,11);
 assert.equal(r.MINIGAME_BOXES.length,15);
 assert.equal(new Set(r.MINIGAME_BOXES).size,15);
 assert.equal(r.minigameFor(25),null);
-assert.equal(new Set(commonGames()).size,8);
-for(const kind of [0,1,2,3,4,5,6,7])assert.equal(commonGames().filter(x=>x===kind).length,kind===7?1:2);
+assert.equal(new Set(commonGames()).size,11);
+for(let kind=0;kind<11;kind++)assert.equal(commonGames().filter(x=>x===kind).length,kind<4?2:1);
 function commonGames(){return Array.from({length:24},(_,i)=>r.minigameFor(i+1)).filter(x=>x!==null);}
 assert.equal(commonGames().length,15);
 assert.equal(r.normalizeName('  Luz   del Mar  '),'Luz del Mar');
@@ -68,9 +70,17 @@ assert.equal(r.gate(r.empty(),25,at('2026-12-24T02:59:59.999Z'),false),'specialL
 assert.equal(r.gate(r.empty(),25,at('2026-12-23T15:00:00Z'),false),'specialLocked');
 for (const date of [boundary,at('2026-12-24T03:00:00.001Z'),at('2026-12-31T15:00:00Z'),at('2027-02-01T15:00:00Z')]) assert.equal(r.gate(r.empty(),25,date,false),null);
 assert.equal(r.gate(r.empty(),25,at('2026-11-25T15:00:00Z'),true),null);
-const production=vm.createContext({window:{},Intl,Date});vm.runInContext(source.replace('modoPrueba: true','modoPrueba: false'),production);
+const production=vm.createContext({window:{},crypto:require('node:crypto').webcrypto,Intl,Date});vm.runInContext(source,production);
 assert.equal(production.window.Navidad4Core.gate(r.empty(),25,at('2026-11-25T15:00:00Z'),true),'specialLocked');
-const restricted=vm.createContext({window:{},Intl,Date});vm.runInContext(source.replace('especialDisponibleEnPrueba: true','especialDisponibleEnPrueba: false'),restricted);
+const release=production.window.Navidad4Core;assert.equal(release.CONFIG.modoPrueba,false);assert.equal(release.CONFIG.especialDisponibleEnPrueba,false);
+assert.equal(release.gate(release.empty(),1,at('2026-12-01T02:59:59.999Z'),true),'notStarted','A test argument cannot bypass the published start date');
+let live=release.open(release.empty(),1,firstDay,true).state;
+assert.equal(release.gate(live,7,at('2026-12-02T02:59:59.999Z'),true),'dailyLocked','A saved test preference cannot bypass the daily quota');
+assert.equal(release.gate(live,7,at('2026-12-02T03:00:00Z'),true),null);
+live=release.open(release.empty(),1,boundary).state;live=release.open(live,25,boundary).state;
+assert.equal(live.records.length,2);assert.equal(release.gate(live,2,boundary),'dailyLocked');
+const specialFirst=release.open(release.empty(),25,boundary).state;assert.equal(release.gate(specialFirst,1,boundary),null);
+const restricted=vm.createContext({window:{},Intl,Date});vm.runInContext(trialSource.replace('especialDisponibleEnPrueba: true','especialDisponibleEnPrueba: false'),restricted);
 assert.equal(restricted.window.Navidad4Core.gate(r.empty(),25,at('2026-11-25T15:00:00Z'),true),'specialLocked');
 assert.equal(r.gate(r.empty(),1,at('2026-12-01T02:59:59.999Z'),false),'notStarted');
 assert.equal(r.gate(r.empty(),1,firstDay,false),null);

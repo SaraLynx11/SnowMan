@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),root={};vm.runInNewContext(fs.readFileSync('js/games/progress.js','utf8'),{window:root});const p=root.NavidadGameProgress;
+let s=p.empty();assert.equal(s.total,0);assert.throws(()=>p.record(s,1,{won:true,score:5,goal:5}));
+s=p.unlock(s,1);s=p.unlock(s,1);assert.equal(s.unlocked.length,1);const pristine=JSON.stringify(s);
+let r=p.record(s,1,{won:false,score:3,goal:6});assert.equal(JSON.stringify(s),pristine);assert.equal(r.earned,300);assert.equal(r.state.total,300);assert.equal(r.state.stats[1].plays,1);assert.equal(r.state.stats[1].wins,0);
+r=p.record(r.state,1,{won:true,score:6,goal:6,bonus:120});assert.equal(r.earned,1120);assert.equal(r.state.total,1420);assert.equal(r.state.stats[1].best,1120);assert.equal(r.state.stats[1].wins,1);assert(r.record);
+r=p.record(r.state,1,{won:false,score:0,goal:6});assert.equal(r.state.total,1420);assert.equal(r.state.stats[1].best,1120);assert(!r.record);
+for(const result of [{score:Infinity,goal:1},{score:2,goal:0},{score:NaN,goal:2}])assert.equal(p.points(result),0);
+assert.equal(p.points({score:1e9,goal:1,won:true,bonus:1e8}),1400);assert.equal(p.points({score:-20,goal:4,won:false}),0);
+const bad=p.validate({unlocked:[-1,0,0,10,11,'2'],total:Infinity,stats:{1:{best:NaN,plays:-1,wins:'a'}}});assert.equal(bad.total,0);assert.deepEqual([...bad.unlocked],[0,10]);assert.equal(bad.stats[1].best,0);
+assert.equal(p.validate(JSON.parse(JSON.stringify(r.state))).total,1420);module.exports=Promise.resolve();console.log('PASS: arcade unlocking, cumulative points on wins and losses, personal records, replay counts, immutable updates and corrupt-storage validation.');

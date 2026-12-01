@@ -1,6 +1,6 @@
 (function(root){
 'use strict';
-function create({data,openDialog,closeDialog,closeGifts,readStore,writeStore,motion,blocked,chime=()=>{}}){
+function create({data,openDialog,closeDialog,closeGifts,readStore,writeStore,motion,blocked,chime=()=>{},onComplete=()=>{}}){
  const $=s=>document.querySelector(s),core=Navidad4CardsCore.create(data),KEY='navidad4-cards-v3';
  let state=core.empty(),pending=null,gesture=null,animation=null,clickBlockUntil=0;
  const album=$('#albumDialog'),spread=$('#albumSpread'),cardDialog=$('#cardDialog');
@@ -16,26 +16,40 @@ function create({data,openDialog,closeDialog,closeGifts,readStore,writeStore,mot
   $('#albumTotal').textContent=state.owned.length+' / '+core.catalog.length;
   for(const b of document.querySelectorAll('.card-secret'))b.dataset.collected=String(owned(b.dataset.card));
  }
- function showCard(card){
+ function showCard(card,{reward=false}={}){
   if(blocked())return;pending=card;
-  $('#cardNumber').textContent='TARJETA '+number(card);$('#cardCategory').textContent=group(card).name;
+  $('#cardNumber').textContent=(reward?'TARJETA GANADA · ':'TARJETA ')+number(card);$('#cardCategory').textContent=group(card).name;
   $('#cardImage').src=card.src;$('#cardImage').alt=card.title;cardDialog.dataset.category=card.category;
-  $('#collectCardBtn').textContent=owned(card.id)?(album.open?'Volver al álbum':'Volver'):'Coleccionar tarjeta';
+  $('#collectCardBtn').textContent=owned(card.id)?(reward?'Continuar':album.open?'Volver al álbum':'Volver'):'Coleccionar tarjeta';
   openDialog('#cardDialog');
  }
  function collect(){
   if(!pending)return;const card=pending;
   if(!owned(card.id)){
-   const latest=load();state=core.collect({...state,owned:[...state.owned,...latest.owned]},card.id);save();counters();
+   const latest=load(),before=core.validate({...state,owned:[...state.owned,...latest.owned],celebrated:[...state.celebrated,...latest.celebrated]});state=core.collect(before,card.id);save();counters();
    if(album.open)renderAlbum();
    const btn=$('#cardsBtn');if(motion()&&typeof btn.animate==='function')btn.animate([{transform:'scale(1)'},{transform:'scale(1.035)'},{transform:'scale(1)'}],{duration:220,easing:'ease-out'});
    $('#announcement').textContent=group(card).name+', tarjeta '+number(card)+' coleccionada.';chime();
+   const completed=state.celebrated.filter(id=>!before.celebrated.includes(id));
+   closeDialog(cardDialog);for(const id of completed)onComplete(core.groups.find(g=>g.id===id));return;
   }
   closeDialog(cardDialog);
+ }
+ function awardForWin(){
+  const latest=load();state=core.validate({...state,owned:[...state.owned,...latest.owned],celebrated:[...state.celebrated,...latest.celebrated]});
+  const random=new Uint32Array(1);if(root.crypto?.getRandomValues)root.crypto.getRandomValues(random);
+  const result=core.reward(state,random[0]);state=result.state;save();counters();if(album.open)renderAlbum();
+  return result.card?{card:result.card,completed:result.completed}:null;
+ }
+ function showReward(receipt){
+  if(!receipt)return;showCard(receipt.card,{reward:true});
+  $('#announcement').textContent='Ganaste una tarjeta de '+group(receipt.card).name+'. Ya está guardada en tu álbum.';
+  for(const id of receipt.completed)onComplete(core.groups.find(g=>g.id===id));
  }
  function slot(card){
   const found=owned(card.id),s=el(found?'button':'div','album-slot '+(found?'is-collected':'is-locked'));
   const art=el('div','album-art');s.style.setProperty('--card-ratio',card.width>0&&card.height>0?String(card.width/card.height):'0.75');
+  s.style.setProperty('--card-shine-delay',-(card.number%8)+'s');
   s.dataset.cardId=card.id;s.setAttribute('aria-label',found?card.title:'Tarjeta '+number(card)+', por descubrir');
   if(found){const im=el('img');im.src=card.src;im.alt='';im.draggable=false;im.loading='lazy';art.append(im);s.onclick=()=>showCard(card);}
   else{art.append(el('span','album-question','?'));}
@@ -44,13 +58,13 @@ function create({data,openDialog,closeDialog,closeGifts,readStore,writeStore,mot
  function renderAlbum(){
   const g=core.groups[state.page],cards=core.forCategory(g.id),mid=Math.ceil(cards.length/2);
   album.dataset.category=g.id;$('#albumCategory').textContent=g.name;
-  $('#albumCategoryCount').textContent=cards.filter(c=>owned(c.id)).length+' / '+cards.length;
+  const count=cards.filter(c=>owned(c.id)).length;$('#albumCategoryCount').textContent=count===cards.length?'Completa · '+count+' / '+cards.length:count+' / '+cards.length;
   $('#albumPage').textContent=(state.page+1)+' / '+core.groups.length;
   spread.setAttribute('aria-label',g.name);spread.setAttribute('aria-labelledby','album-tab-'+g.id);
   const holder=$('#albumLeaves');holder.replaceChildren();
   for(const half of [cards.slice(0,mid),cards.slice(mid)]){const leaf=el('div','album-leaf');half.forEach(c=>leaf.append(slot(c)));holder.append(leaf);}
   $('#albumPrev').disabled=state.page===0;$('#albumNext').disabled=state.page===core.groups.length-1;
-  for(const tab of document.querySelectorAll('.album-tab')){const selected=tab.dataset.category===g.id;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;}
+  for(const tab of document.querySelectorAll('.album-tab')){const selected=tab.dataset.category===g.id;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;tab.dataset.complete=String(core.complete(state.owned).includes(tab.dataset.category));}
   counters();
  }
  function cancelGesture(){
@@ -73,7 +87,7 @@ function create({data,openDialog,closeDialog,closeGifts,readStore,writeStore,mot
   for(const card of core.forScene(scene)){
    const [x,y,w,h]=card.location.at,b=el('button','card-secret');b.type='button';b.dataset.card=card.id;
    b.dataset.collected=String(owned(card.id));b.setAttribute('aria-label','Descubrir tarjeta oculta');
-   b.style.cssText=`--x:${x}%;--y:${y}%;--w:${w}%;--h:${h}%;`;
+   b.style.cssText=`--x:${x}%;--y:${y}%;--w:${w}%;--h:${h}%;--glint-offset:${-(card.number%8)}s;`;
    b.innerHTML='<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 23 16 36 20 23 24 20 37 17 24 4 20 17 16Z"/><path class="tiny-glint" d="m32 4 1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/></svg>';
    b.onclick=()=>showCard(card);holder.append(b);
   }
@@ -111,10 +125,10 @@ function create({data,openDialog,closeDialog,closeGifts,readStore,writeStore,mot
  cardDialog.addEventListener('close',()=>{pending=null;$('#cardImage').removeAttribute('src');});
  addEventListener('pagehide',cancelGesture);
  addEventListener('storage',e=>{
-  if(e.key!==KEY)return;const latest=load();state=core.validate({...latest,owned:[...latest.owned,...state.owned],page:album.open?state.page:latest.page});
+  if(e.key!==KEY)return;const latest=load();state=core.validate({...latest,owned:[...latest.owned,...state.owned],celebrated:[...latest.celebrated,...state.celebrated],page:album.open?state.page:latest.page});
   counters();if(album.open)renderAlbum();
  });
- counters();return Object.freeze({renderScene,cancelGesture});
+ counters();return Object.freeze({renderScene,cancelGesture,awardForWin,showReward});
 }
 root.Navidad4Cards=Object.freeze({create});
 })(window);
