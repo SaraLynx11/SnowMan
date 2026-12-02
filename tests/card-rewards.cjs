@@ -17,21 +17,21 @@ const core=root.Navidad4CardsCore.create(data),KEY='navidad4-cards-v3';
 let initial=core.empty();for(const c of core.forCategory('grinch').slice(0,-1))initial=core.collect(initial,c.id);
 storage.set(KEY,JSON.stringify(initial));
 const ui=root.Navidad4Cards.create({data,openDialog:id=>{opened.push(id);$(id).open=true;},closeDialog:n=>{n.open=false;n.events.close?.();},closeGifts(){},readStore:k=>storage.get(k),writeStore:(k,v)=>storage.set(k,v),motion:()=>false,blocked:()=>false,onComplete:g=>completed.push(g.id)});
-assert.equal($('#albumTabs').children.length,11);
+assert.equal($('#albumTabs').children.length,12);
 ui.renderScene(0);const fixed=$('#secrets').children.find(b=>b.dataset.card==='grinch-09');assert(fixed);fixed.onclick();$('#collectCardBtn').onclick();
 assert.deepEqual(completed,['grinch']);assert(JSON.parse(storage.get(KEY)).celebrated.includes('grinch'));
 fixed.onclick();$('#collectCardBtn').onclick();assert.deepEqual(completed,['grinch'],'Reopening an owned card cannot repeat the completion celebration');
 let receipt=ui.awardForWin();assert(receipt.card);assert(JSON.parse(storage.get(KEY)).owned.includes(receipt.card.id),'Win is saved before its popup opens');
 ui.showReward(receipt);assert($('#cardNumber').textContent.startsWith('TARJETA GANADA'));assert.equal($('#collectCardBtn').textContent,'Continuar');assert.equal($('#cardImage').src,receipt.card.src);$('#collectCardBtn').onclick();
-for(let i=1;i<48;i++){receipt=ui.awardForWin();assert(receipt.card);ui.showReward(receipt);$('#collectCardBtn').onclick();}
-assert.equal(ui.awardForWin(),null);assert.deepEqual(completed,['grinch']);
+for(let i=1;i<58;i++){receipt=ui.awardForWin();assert(receipt.card);ui.showReward(receipt);$('#collectCardBtn').onclick();}
+assert.equal(ui.awardForWin(),null);assert.deepEqual(completed,['grinch','aristocats']);
 for(const card of core.catalog.filter(c=>c.location&&c.source==='minigame')){
  ui.renderScene(card.location.scene);const clue=$('#secrets').children.find(b=>b.dataset.card===card.id);assert(clue);clue.onclick();
  assert.equal($('#cardImage').src,card.src);assert.equal($('#collectCardBtn').textContent,'Coleccionar tarjeta');$('#collectCardBtn').onclick();
  assert.equal(clue.dataset.collected,'true');clue.onclick();assert.equal($('#collectCardBtn').textContent,'Volver');$('#collectCardBtn').onclick();
 }
-assert.equal(completed.length,6);assert.equal(new Set(completed).size,6);
-const final=JSON.parse(storage.get(KEY));assert.equal(final.owned.length,89);assert.equal(new Set(final.owned).size,89);
+assert.equal(completed.length,7);assert.equal(new Set(completed).size,7);
+const final=JSON.parse(storage.get(KEY));assert.equal(final.owned.length,99);assert.equal(new Set(final.owned).size,99);
 // The real app callback must grant cards only for completed wins, once per run,
 // and preserve the existing gift flow independently from practice rewards.
 const app=fs.readFileSync('js/app.js','utf8'),start=app.slice(app.indexOf('function startGame(){'),app.indexOf('function showPrize('));

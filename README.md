@@ -54,7 +54,7 @@ En escritorio, Árbol de deseos está fijo abajo a la derecha. En pantallas de h
 - Los mismos cinco interiores, sus animaciones y los efectos del exterior.
 - 25 regalos en total: uno común por día desde el 1 de diciembre de 2026 y el principal desde el 24, a las 00:00 de Argentina. El principal no consume el cupo común.
 - Once tipos de minijuego, sus niveles, reintentos y los 15 regalos con reto.
-- El álbum tiene 123 tarjetas en once categorías: 75 ocultas en lugares fijos y 48 de minijuegos. Los identificadores y el progreso anterior se conservan. Los brillitos del exterior dejan libre el árbol para los deseos.
+- El álbum tiene 133 tarjetas en doce categorías: 75 ocultas en lugares fijos y 58 de minijuegos. Los identificadores y el progreso anterior se conservan. Los brillitos del exterior dejan libre el árbol para los deseos.
 - Las seis canciones por escenario y el control de volumen.
 - El ingreso con nombre y el botón **Reiniciar página**, que vuelve a comenzar con regalos y álbum vacíos.
 
@@ -70,7 +70,7 @@ El botón **Minijuegos** abre el salón con los retos descubiertos al tocar los 
 
 Al confirmar la API el canje del rol aparece un festejo de bastones, árboles, muñecos, gorros, regalos y copos. Completar una categoría del álbum también dispara este festejo, una sola vez. Los premios tienen dos bastones decorativos a los costados. Los indicios de tarjetas brillan cada cinco segundos y hay destellos ligeros distribuidos por los escenarios.
 
-Cada partida ganada entrega automáticamente una tarjeta nueva del lote de 48, también al repetir un juego desde el salón. Se guarda al ganar: cerrar su pantalla no la pierde. En los retos de regalos se muestra después de aceptar el premio. Perder o abandonar no entrega tarjeta; al agotar el lote no se duplican tarjetas. Hay 75 descubrimientos fijos de escenario, incluida Disney 9 en el árbol izquierdo de la casa de Donald. Las tarjetas ya conseguidas se conservan. Detalles en `docs/ALBUM-2026.md`.
+Cada partida ganada entrega automáticamente una tarjeta nueva del lote de 58, también al repetir un juego desde el salón. Se guarda al ganar: cerrar su pantalla no la pierde. En los retos de regalos se muestra después de aceptar el premio. Perder o abandonar no entrega tarjeta; al agotar el lote no se duplican tarjetas. Hay 75 descubrimientos fijos de escenario, incluida Disney 9 en el árbol izquierdo de la casa de Donald. Las tarjetas ya conseguidas se conservan. Detalles en `docs/ALBUM-2026.md`.
 
 El botón Galletitas abre un taller con el bosque suministrado, nieve y la música Main. Permite elegir entre siete bases, agregar adornos y glasé, escribir un cartel y elegir uno de los cinco muñequitos. Las creaciones y el borrador se guardan en ese navegador, con una galería para editarlas y una opción de descarga PNG. Detalles en `docs/GALLETITAS-2026.md`.
 
@@ -95,3 +95,7 @@ node tools/check.mjs
 Se verifican los recursos extraídos, el inventario, las tarjetas, los once juegos, los premios por victoria, las categorías completas, la música, el reinicio y la integración de Discord. Las llamadas al bot en las pruebas son simuladas.
 
 Para publicar la página y la API juntas en Vercel, ver `docs/CONECTAR-VERCEL.md`. La compilación prepara `dist` con los archivos públicos; la función se detecta desde `api/reclamar.js`.
+
+## Los aristogatos y compatibilidad del taller
+
+Se agregan diez tarjetas de Los aristogatos como duodécima categoría, disponibles únicamente al ganar minijuegos. No se cambian los identificadores, recursos ni ubicaciones de las 123 tarjetas anteriores; las once hojas completas conservan su estado. El guardado usa las mismas claves y versiones. El taller usa nombres de interfaz `bakery-*` para evitar los filtros de avisos de cookies de Brave, conservando sus creaciones guardadas y sus recursos. Ver `docs/ARISTOGATOS-2026.md`.

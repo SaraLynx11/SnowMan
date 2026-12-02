@@ -7,7 +7,8 @@ const GROUPS=Object.freeze([
  {id:'harry',name:'Harry Potter',count:6},{id:'special',name:'Especiales',count:12},
  {id:'avatar',name:'Avatar',count:13},{id:'dragonball',name:'Dragon Ball',count:13},
  {id:'onepiece',name:'One Piece',count:13},{id:'pokemon',name:'Pokémon',count:16},
- {id:'ghibli',name:'Studio Ghibli',count:13}
+ {id:'ghibli',name:'Studio Ghibli',count:13},
+ {id:'aristocats',name:'Los aristogatos',count:10}
 ].map(Object.freeze));
 // One object, one card, forever. Coordinates are percentages of the scene.
 const LOCATIONS=Object.freeze([

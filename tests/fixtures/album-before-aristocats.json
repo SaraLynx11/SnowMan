@@ -1,0 +1,1238 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "disney",
+      "name": "Disney"
+    },
+    {
+      "id": "grinch",
+      "name": "El Grinch"
+    },
+    {
+      "id": "jack",
+      "name": "El Extraño mundo de Jack"
+    },
+    {
+      "id": "pooh",
+      "name": "Winnie Pooh"
+    },
+    {
+      "id": "harry",
+      "name": "Harry Potter"
+    },
+    {
+      "id": "special",
+      "name": "Especiales"
+    },
+    {
+      "id": "avatar",
+      "name": "Avatar"
+    },
+    {
+      "id": "dragonball",
+      "name": "Dragon Ball"
+    },
+    {
+      "id": "onepiece",
+      "name": "One Piece"
+    },
+    {
+      "id": "pokemon",
+      "name": "Pokémon"
+    },
+    {
+      "id": "ghibli",
+      "name": "Studio Ghibli"
+    }
+  ],
+  "cards": [
+    {
+      "id": "disney-01",
+      "category": "disney",
+      "number": 1,
+      "title": "Disney · 01",
+      "width": 646,
+      "height": 659,
+      "src": "assets/images/cards/disney/disney-01.webp"
+    },
+    {
+      "id": "disney-02",
+      "category": "disney",
+      "number": 2,
+      "title": "Disney · 02",
+      "width": 736,
+      "height": 414,
+      "src": "assets/images/cards/disney/disney-02.webp"
+    },
+    {
+      "id": "disney-03",
+      "category": "disney",
+      "number": 3,
+      "title": "Disney · 03",
+      "width": 540,
+      "height": 537,
+      "src": "assets/images/cards/disney/disney-03.webp"
+    },
+    {
+      "id": "disney-04",
+      "category": "disney",
+      "number": 4,
+      "title": "Disney · 04",
+      "width": 736,
+      "height": 368,
+      "src": "assets/images/cards/disney/disney-04.webp"
+    },
+    {
+      "id": "disney-05",
+      "category": "disney",
+      "number": 5,
+      "title": "Disney · 05",
+      "width": 720,
+      "height": 550,
+      "src": "assets/images/cards/disney/disney-05.webp"
+    },
+    {
+      "id": "disney-06",
+      "category": "disney",
+      "number": 6,
+      "title": "Disney · 06",
+      "width": 735,
+      "height": 627,
+      "src": "assets/images/cards/disney/disney-06.webp"
+    },
+    {
+      "id": "disney-07",
+      "category": "disney",
+      "number": 7,
+      "title": "Disney · 07",
+      "width": 678,
+      "height": 616,
+      "src": "assets/images/cards/disney/disney-07.webp"
+    },
+    {
+      "id": "disney-08",
+      "category": "disney",
+      "number": 8,
+      "title": "Disney · 08",
+      "width": 736,
+      "height": 414,
+      "src": "assets/images/cards/disney/disney-08.webp"
+    },
+    {
+      "id": "grinch-01",
+      "category": "grinch",
+      "number": 1,
+      "title": "El Grinch · 01",
+      "width": 1000,
+      "height": 608,
+      "src": "assets/images/cards/grinch/grinch-01.webp"
+    },
+    {
+      "id": "grinch-02",
+      "category": "grinch",
+      "number": 2,
+      "title": "El Grinch · 02",
+      "width": 736,
+      "height": 661,
+      "src": "assets/images/cards/grinch/grinch-02.webp"
+    },
+    {
+      "id": "grinch-03",
+      "category": "grinch",
+      "number": 3,
+      "title": "El Grinch · 03",
+      "width": 1000,
+      "height": 563,
+      "src": "assets/images/cards/grinch/grinch-03.webp"
+    },
+    {
+      "id": "grinch-04",
+      "category": "grinch",
+      "number": 4,
+      "title": "El Grinch · 04",
+      "width": 720,
+      "height": 720,
+      "src": "assets/images/cards/grinch/grinch-04.webp"
+    },
+    {
+      "id": "grinch-05",
+      "category": "grinch",
+      "number": 5,
+      "title": "El Grinch · 05",
+      "width": 736,
+      "height": 490,
+      "src": "assets/images/cards/grinch/grinch-05.webp"
+    },
+    {
+      "id": "grinch-06",
+      "category": "grinch",
+      "number": 6,
+      "title": "El Grinch · 06",
+      "width": 600,
+      "height": 406,
+      "src": "assets/images/cards/grinch/grinch-06.webp"
+    },
+    {
+      "id": "grinch-07",
+      "category": "grinch",
+      "number": 7,
+      "title": "El Grinch · 07",
+      "width": 564,
+      "height": 697,
+      "src": "assets/images/cards/grinch/grinch-07.webp"
+    },
+    {
+      "id": "grinch-08",
+      "category": "grinch",
+      "number": 8,
+      "title": "El Grinch · 08",
+      "width": 736,
+      "height": 743,
+      "src": "assets/images/cards/grinch/grinch-08.webp"
+    },
+    {
+      "id": "grinch-09",
+      "category": "grinch",
+      "number": 9,
+      "title": "El Grinch · 09",
+      "width": 736,
+      "height": 731,
+      "src": "assets/images/cards/grinch/grinch-09.webp"
+    },
+    {
+      "id": "jack-01",
+      "category": "jack",
+      "number": 1,
+      "title": "El Extraño mundo de Jack · 01",
+      "width": 500,
+      "height": 300,
+      "src": "assets/images/cards/jack/jack-01.webp"
+    },
+    {
+      "id": "jack-02",
+      "category": "jack",
+      "number": 2,
+      "title": "El Extraño mundo de Jack · 02",
+      "width": 1000,
+      "height": 563,
+      "src": "assets/images/cards/jack/jack-02.webp"
+    },
+    {
+      "id": "jack-03",
+      "category": "jack",
+      "number": 3,
+      "title": "El Extraño mundo de Jack · 03",
+      "width": 750,
+      "height": 861,
+      "src": "assets/images/cards/jack/jack-03.webp"
+    },
+    {
+      "id": "jack-04",
+      "category": "jack",
+      "number": 4,
+      "title": "El Extraño mundo de Jack · 04",
+      "width": 1000,
+      "height": 1214,
+      "src": "assets/images/cards/jack/jack-04.webp"
+    },
+    {
+      "id": "jack-05",
+      "category": "jack",
+      "number": 5,
+      "title": "El Extraño mundo de Jack · 05",
+      "width": 718,
+      "height": 438,
+      "src": "assets/images/cards/jack/jack-05.webp"
+    },
+    {
+      "id": "jack-06",
+      "category": "jack",
+      "number": 6,
+      "title": "El Extraño mundo de Jack · 06",
+      "width": 731,
+      "height": 1300,
+      "src": "assets/images/cards/jack/jack-06.webp"
+    },
+    {
+      "id": "pooh-01",
+      "category": "pooh",
+      "number": 1,
+      "title": "Winnie Pooh · 01",
+      "width": 735,
+      "height": 725,
+      "src": "assets/images/cards/pooh/pooh-01.webp"
+    },
+    {
+      "id": "pooh-02",
+      "category": "pooh",
+      "number": 2,
+      "title": "Winnie Pooh · 02",
+      "width": 736,
+      "height": 920,
+      "src": "assets/images/cards/pooh/pooh-02.webp"
+    },
+    {
+      "id": "pooh-03",
+      "category": "pooh",
+      "number": 3,
+      "title": "Winnie Pooh · 03",
+      "width": 736,
+      "height": 570,
+      "src": "assets/images/cards/pooh/pooh-03.webp"
+    },
+    {
+      "id": "pooh-04",
+      "category": "pooh",
+      "number": 4,
+      "title": "Winnie Pooh · 04",
+      "width": 636,
+      "height": 433,
+      "src": "assets/images/cards/pooh/pooh-04.webp"
+    },
+    {
+      "id": "harry-01",
+      "category": "harry",
+      "number": 1,
+      "title": "Harry Potter · 01",
+      "width": 731,
+      "height": 1300,
+      "src": "assets/images/cards/harry/harry-01.webp"
+    },
+    {
+      "id": "harry-02",
+      "category": "harry",
+      "number": 2,
+      "title": "Harry Potter · 02",
+      "width": 500,
+      "height": 635,
+      "src": "assets/images/cards/harry/harry-02.webp"
+    },
+    {
+      "id": "harry-03",
+      "category": "harry",
+      "number": 3,
+      "title": "Harry Potter · 03",
+      "width": 736,
+      "height": 716,
+      "src": "assets/images/cards/harry/harry-03.webp"
+    },
+    {
+      "id": "harry-04",
+      "category": "harry",
+      "number": 4,
+      "title": "Harry Potter · 04",
+      "width": 500,
+      "height": 480,
+      "src": "assets/images/cards/harry/harry-04.webp"
+    },
+    {
+      "id": "harry-05",
+      "category": "harry",
+      "number": 5,
+      "title": "Harry Potter · 05",
+      "width": 731,
+      "height": 1300,
+      "src": "assets/images/cards/harry/harry-05.webp"
+    },
+    {
+      "id": "harry-06",
+      "category": "harry",
+      "number": 6,
+      "title": "Harry Potter · 06",
+      "width": 731,
+      "height": 1300,
+      "src": "assets/images/cards/harry/harry-06.webp"
+    },
+    {
+      "id": "special-01",
+      "category": "special",
+      "number": 1,
+      "title": "Especiales · 01",
+      "width": 736,
+      "height": 414,
+      "src": "assets/images/cards/special/special-01.webp"
+    },
+    {
+      "id": "special-02",
+      "category": "special",
+      "number": 2,
+      "title": "Especiales · 02",
+      "width": 736,
+      "height": 414,
+      "src": "assets/images/cards/special/special-02.webp"
+    },
+    {
+      "id": "special-03",
+      "category": "special",
+      "number": 3,
+      "title": "Especiales · 03",
+      "width": 1000,
+      "height": 1000,
+      "src": "assets/images/cards/special/special-03.webp"
+    },
+    {
+      "id": "special-04",
+      "category": "special",
+      "number": 4,
+      "title": "Especiales · 04",
+      "width": 450,
+      "height": 256,
+      "src": "assets/images/cards/special/special-04.webp"
+    },
+    {
+      "id": "special-05",
+      "category": "special",
+      "number": 5,
+      "title": "Especiales · 05",
+      "width": 1000,
+      "height": 667,
+      "src": "assets/images/cards/special/special-05.webp"
+    },
+    {
+      "id": "angelito-01",
+      "category": "special",
+      "number": 6,
+      "title": "Mi pobre angelito · 01",
+      "width": 736,
+      "height": 904,
+      "src": "assets/images/cards/special/angelito-01.webp"
+    },
+    {
+      "id": "angelito-02",
+      "category": "special",
+      "number": 7,
+      "title": "Mi pobre angelito · 02",
+      "width": 734,
+      "height": 413,
+      "src": "assets/images/cards/special/angelito-02.webp"
+    },
+    {
+      "id": "angelito-03",
+      "category": "special",
+      "number": 8,
+      "title": "Mi pobre angelito · 03",
+      "width": 720,
+      "height": 405,
+      "src": "assets/images/cards/special/angelito-03.webp"
+    },
+    {
+      "id": "angelito-04",
+      "category": "special",
+      "number": 9,
+      "title": "Mi pobre angelito · 04",
+      "width": 735,
+      "height": 434,
+      "src": "assets/images/cards/special/angelito-04.webp"
+    },
+    {
+      "id": "shrek-01",
+      "category": "special",
+      "number": 10,
+      "title": "Shrek · 01",
+      "width": 450,
+      "height": 315,
+      "src": "assets/images/cards/special/shrek-01.webp"
+    },
+    {
+      "id": "avatar-01",
+      "category": "avatar",
+      "number": 1,
+      "title": "Avatar · 01",
+      "width": 640,
+      "height": 903,
+      "src": "assets/images/cards/avatar/avatar-01.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-02",
+      "category": "avatar",
+      "number": 2,
+      "title": "Avatar · 02",
+      "width": 1080,
+      "height": 727,
+      "src": "assets/images/cards/avatar/avatar-02.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-03",
+      "category": "avatar",
+      "number": 3,
+      "title": "Avatar · 03",
+      "width": 750,
+      "height": 744,
+      "src": "assets/images/cards/avatar/avatar-03.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-04",
+      "category": "avatar",
+      "number": 4,
+      "title": "Avatar · 04",
+      "width": 500,
+      "height": 500,
+      "src": "assets/images/cards/avatar/avatar-04.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-05",
+      "category": "avatar",
+      "number": 5,
+      "title": "Avatar · 05",
+      "width": 250,
+      "height": 250,
+      "src": "assets/images/cards/avatar/avatar-05.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-06",
+      "category": "avatar",
+      "number": 6,
+      "title": "Avatar · 06",
+      "width": 735,
+      "height": 687,
+      "src": "assets/images/cards/avatar/avatar-06.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-07",
+      "category": "avatar",
+      "number": 7,
+      "title": "Avatar · 07",
+      "width": 1080,
+      "height": 1350,
+      "src": "assets/images/cards/avatar/avatar-07.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-08",
+      "category": "avatar",
+      "number": 8,
+      "title": "Avatar · 08",
+      "width": 1200,
+      "height": 2400,
+      "src": "assets/images/cards/avatar/avatar-08.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-09",
+      "category": "avatar",
+      "number": 9,
+      "title": "Avatar · 09",
+      "width": 500,
+      "height": 378,
+      "src": "assets/images/cards/avatar/avatar-09.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-10",
+      "category": "avatar",
+      "number": 10,
+      "title": "Avatar · 10",
+      "width": 735,
+      "height": 561,
+      "src": "assets/images/cards/avatar/avatar-10.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-11",
+      "category": "avatar",
+      "number": 11,
+      "title": "Avatar · 11",
+      "width": 736,
+      "height": 857,
+      "src": "assets/images/cards/avatar/avatar-11.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-12",
+      "category": "avatar",
+      "number": 12,
+      "title": "Avatar · 12",
+      "width": 803,
+      "height": 1133,
+      "src": "assets/images/cards/avatar/avatar-12.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "avatar-13",
+      "category": "avatar",
+      "number": 13,
+      "title": "Avatar · 13",
+      "width": 565,
+      "height": 800,
+      "src": "assets/images/cards/avatar/avatar-13.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-01",
+      "category": "dragonball",
+      "number": 1,
+      "title": "Dragon Ball · 01",
+      "width": 736,
+      "height": 736,
+      "src": "assets/images/cards/dragonball/dragonball-01.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-02",
+      "category": "dragonball",
+      "number": 2,
+      "title": "Dragon Ball · 02",
+      "width": 1200,
+      "height": 1106,
+      "src": "assets/images/cards/dragonball/dragonball-02.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-03",
+      "category": "dragonball",
+      "number": 3,
+      "title": "Dragon Ball · 03",
+      "width": 1152,
+      "height": 1536,
+      "src": "assets/images/cards/dragonball/dragonball-03.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-04",
+      "category": "dragonball",
+      "number": 4,
+      "title": "Dragon Ball · 04",
+      "width": 619,
+      "height": 680,
+      "src": "assets/images/cards/dragonball/dragonball-04.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-05",
+      "category": "dragonball",
+      "number": 5,
+      "title": "Dragon Ball · 05",
+      "width": 669,
+      "height": 373,
+      "src": "assets/images/cards/dragonball/dragonball-05.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-06",
+      "category": "dragonball",
+      "number": 6,
+      "title": "Dragon Ball · 06",
+      "width": 680,
+      "height": 1266,
+      "src": "assets/images/cards/dragonball/dragonball-06.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-07",
+      "category": "dragonball",
+      "number": 7,
+      "title": "Dragon Ball · 07",
+      "width": 1199,
+      "height": 1200,
+      "src": "assets/images/cards/dragonball/dragonball-07.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-08",
+      "category": "dragonball",
+      "number": 8,
+      "title": "Dragon Ball · 08",
+      "width": 1000,
+      "height": 539,
+      "src": "assets/images/cards/dragonball/dragonball-08.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-09",
+      "category": "dragonball",
+      "number": 9,
+      "title": "Dragon Ball · 09",
+      "width": 1200,
+      "height": 1688,
+      "src": "assets/images/cards/dragonball/dragonball-09.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-10",
+      "category": "dragonball",
+      "number": 10,
+      "title": "Dragon Ball · 10",
+      "width": 736,
+      "height": 736,
+      "src": "assets/images/cards/dragonball/dragonball-10.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-11",
+      "category": "dragonball",
+      "number": 11,
+      "title": "Dragon Ball · 11",
+      "width": 1130,
+      "height": 1179,
+      "src": "assets/images/cards/dragonball/dragonball-11.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-12",
+      "category": "dragonball",
+      "number": 12,
+      "title": "Dragon Ball · 12",
+      "width": 736,
+      "height": 1000,
+      "src": "assets/images/cards/dragonball/dragonball-12.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "dragonball-13",
+      "category": "dragonball",
+      "number": 13,
+      "title": "Dragon Ball · 13",
+      "width": 640,
+      "height": 455,
+      "src": "assets/images/cards/dragonball/dragonball-13.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-01",
+      "category": "onepiece",
+      "number": 1,
+      "title": "One Piece · 01",
+      "width": 736,
+      "height": 1472,
+      "src": "assets/images/cards/onepiece/onepiece-01.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-02",
+      "category": "onepiece",
+      "number": 2,
+      "title": "One Piece · 02",
+      "width": 801,
+      "height": 1024,
+      "src": "assets/images/cards/onepiece/onepiece-02.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-03",
+      "category": "onepiece",
+      "number": 3,
+      "title": "One Piece · 03",
+      "width": 748,
+      "height": 1080,
+      "src": "assets/images/cards/onepiece/onepiece-03.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-04",
+      "category": "onepiece",
+      "number": 4,
+      "title": "One Piece · 04",
+      "width": 736,
+      "height": 848,
+      "src": "assets/images/cards/onepiece/onepiece-04.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-05",
+      "category": "onepiece",
+      "number": 5,
+      "title": "One Piece · 05",
+      "width": 694,
+      "height": 1253,
+      "src": "assets/images/cards/onepiece/onepiece-05.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-06",
+      "category": "onepiece",
+      "number": 6,
+      "title": "One Piece · 06",
+      "width": 640,
+      "height": 1136,
+      "src": "assets/images/cards/onepiece/onepiece-06.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-07",
+      "category": "onepiece",
+      "number": 7,
+      "title": "One Piece · 07",
+      "width": 462,
+      "height": 604,
+      "src": "assets/images/cards/onepiece/onepiece-07.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-08",
+      "category": "onepiece",
+      "number": 8,
+      "title": "One Piece · 08",
+      "width": 750,
+      "height": 797,
+      "src": "assets/images/cards/onepiece/onepiece-08.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-09",
+      "category": "onepiece",
+      "number": 9,
+      "title": "One Piece · 09",
+      "width": 640,
+      "height": 640,
+      "src": "assets/images/cards/onepiece/onepiece-09.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-10",
+      "category": "onepiece",
+      "number": 10,
+      "title": "One Piece · 10",
+      "width": 720,
+      "height": 1344,
+      "src": "assets/images/cards/onepiece/onepiece-10.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-11",
+      "category": "onepiece",
+      "number": 11,
+      "title": "One Piece · 11",
+      "width": 1080,
+      "height": 1920,
+      "src": "assets/images/cards/onepiece/onepiece-11.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-12",
+      "category": "onepiece",
+      "number": 12,
+      "title": "One Piece · 12",
+      "width": 828,
+      "height": 779,
+      "src": "assets/images/cards/onepiece/onepiece-12.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "onepiece-13",
+      "category": "onepiece",
+      "number": 13,
+      "title": "One Piece · 13",
+      "width": 500,
+      "height": 620,
+      "src": "assets/images/cards/onepiece/onepiece-13.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-01",
+      "category": "pokemon",
+      "number": 1,
+      "title": "Pokémon · 01",
+      "width": 474,
+      "height": 474,
+      "src": "assets/images/cards/pokemon/pokemon-01.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-02",
+      "category": "pokemon",
+      "number": 2,
+      "title": "Pokémon · 02",
+      "width": 1200,
+      "height": 2400,
+      "src": "assets/images/cards/pokemon/pokemon-02.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-03",
+      "category": "pokemon",
+      "number": 3,
+      "title": "Pokémon · 03",
+      "width": 1200,
+      "height": 2150,
+      "src": "assets/images/cards/pokemon/pokemon-03.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-04",
+      "category": "pokemon",
+      "number": 4,
+      "title": "Pokémon · 04",
+      "width": 736,
+      "height": 736,
+      "src": "assets/images/cards/pokemon/pokemon-04.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-05",
+      "category": "pokemon",
+      "number": 5,
+      "title": "Pokémon · 05",
+      "width": 960,
+      "height": 955,
+      "src": "assets/images/cards/pokemon/pokemon-05.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-06",
+      "category": "pokemon",
+      "number": 6,
+      "title": "Pokémon · 06",
+      "width": 1199,
+      "height": 654,
+      "src": "assets/images/cards/pokemon/pokemon-06.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-07",
+      "category": "pokemon",
+      "number": 7,
+      "title": "Pokémon · 07",
+      "width": 736,
+      "height": 1308,
+      "src": "assets/images/cards/pokemon/pokemon-07.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-08",
+      "category": "pokemon",
+      "number": 8,
+      "title": "Pokémon · 08",
+      "width": 1200,
+      "height": 1200,
+      "src": "assets/images/cards/pokemon/pokemon-08.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-09",
+      "category": "pokemon",
+      "number": 9,
+      "title": "Pokémon · 09",
+      "width": 450,
+      "height": 450,
+      "src": "assets/images/cards/pokemon/pokemon-09.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-10",
+      "category": "pokemon",
+      "number": 10,
+      "title": "Pokémon · 10",
+      "width": 736,
+      "height": 736,
+      "src": "assets/images/cards/pokemon/pokemon-10.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-11",
+      "category": "pokemon",
+      "number": 11,
+      "title": "Pokémon · 11",
+      "width": 735,
+      "height": 799,
+      "src": "assets/images/cards/pokemon/pokemon-11.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-12",
+      "category": "pokemon",
+      "number": 12,
+      "title": "Pokémon · 12",
+      "width": 1200,
+      "height": 2400,
+      "src": "assets/images/cards/pokemon/pokemon-12.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-13",
+      "category": "pokemon",
+      "number": 13,
+      "title": "Pokémon · 13",
+      "width": 1200,
+      "height": 2400,
+      "src": "assets/images/cards/pokemon/pokemon-13.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-14",
+      "category": "pokemon",
+      "number": 14,
+      "title": "Pokémon · 14",
+      "width": 1200,
+      "height": 2400,
+      "src": "assets/images/cards/pokemon/pokemon-14.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-15",
+      "category": "pokemon",
+      "number": 15,
+      "title": "Pokémon · 15",
+      "width": 1200,
+      "height": 2400,
+      "src": "assets/images/cards/pokemon/pokemon-15.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "pokemon-16",
+      "category": "pokemon",
+      "number": 16,
+      "title": "Pokémon · 16",
+      "width": 736,
+      "height": 1308,
+      "src": "assets/images/cards/pokemon/pokemon-16.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-01",
+      "category": "ghibli",
+      "number": 1,
+      "title": "Studio Ghibli · 01",
+      "width": 736,
+      "height": 1308,
+      "src": "assets/images/cards/ghibli/ghibli-01.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-02",
+      "category": "ghibli",
+      "number": 2,
+      "title": "Studio Ghibli · 02",
+      "width": 735,
+      "height": 967,
+      "src": "assets/images/cards/ghibli/ghibli-02.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-03",
+      "category": "ghibli",
+      "number": 3,
+      "title": "Studio Ghibli · 03",
+      "width": 630,
+      "height": 630,
+      "src": "assets/images/cards/ghibli/ghibli-03.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-04",
+      "category": "ghibli",
+      "number": 4,
+      "title": "Studio Ghibli · 04",
+      "width": 1080,
+      "height": 1080,
+      "src": "assets/images/cards/ghibli/ghibli-04.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-05",
+      "category": "ghibli",
+      "number": 5,
+      "title": "Studio Ghibli · 05",
+      "width": 640,
+      "height": 640,
+      "src": "assets/images/cards/ghibli/ghibli-05.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-06",
+      "category": "ghibli",
+      "number": 6,
+      "title": "Studio Ghibli · 06",
+      "width": 624,
+      "height": 800,
+      "src": "assets/images/cards/ghibli/ghibli-06.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-07",
+      "category": "ghibli",
+      "number": 7,
+      "title": "Studio Ghibli · 07",
+      "width": 1024,
+      "height": 652,
+      "src": "assets/images/cards/ghibli/ghibli-07.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-08",
+      "category": "ghibli",
+      "number": 8,
+      "title": "Studio Ghibli · 08",
+      "width": 1200,
+      "height": 967,
+      "src": "assets/images/cards/ghibli/ghibli-08.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-09",
+      "category": "ghibli",
+      "number": 9,
+      "title": "Studio Ghibli · 09",
+      "width": 800,
+      "height": 522,
+      "src": "assets/images/cards/ghibli/ghibli-09.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-10",
+      "category": "ghibli",
+      "number": 10,
+      "title": "Studio Ghibli · 10",
+      "width": 736,
+      "height": 736,
+      "src": "assets/images/cards/ghibli/ghibli-10.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-12",
+      "category": "ghibli",
+      "number": 12,
+      "title": "Studio Ghibli · 12",
+      "width": 627,
+      "height": 1114,
+      "src": "assets/images/cards/ghibli/ghibli-12.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-13",
+      "category": "ghibli",
+      "number": 13,
+      "title": "Studio Ghibli · 13",
+      "width": 600,
+      "height": 600,
+      "src": "assets/images/cards/ghibli/ghibli-13.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "ghibli-14",
+      "category": "ghibli",
+      "number": 14,
+      "title": "Studio Ghibli · 14",
+      "width": 736,
+      "height": 736,
+      "src": "assets/images/cards/ghibli/ghibli-14.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "special-11",
+      "category": "special",
+      "number": 11,
+      "title": "Especiales · 11",
+      "width": 680,
+      "height": 680,
+      "src": "assets/images/cards/special/special-11.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "special-12",
+      "category": "special",
+      "number": 12,
+      "title": "Especiales · 12",
+      "width": 735,
+      "height": 1039,
+      "src": "assets/images/cards/special/special-12.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "jack-07",
+      "category": "jack",
+      "number": 7,
+      "title": "El Extraño mundo de Jack · 07",
+      "width": 736,
+      "height": 1025,
+      "src": "assets/images/cards/jack/jack-07.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "jack-08",
+      "category": "jack",
+      "number": 8,
+      "title": "El Extraño mundo de Jack · 08",
+      "width": 736,
+      "height": 736,
+      "src": "assets/images/cards/jack/jack-08.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "jack-09",
+      "category": "jack",
+      "number": 9,
+      "title": "El Extraño mundo de Jack · 09",
+      "width": 736,
+      "height": 736,
+      "src": "assets/images/cards/jack/jack-09.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "jack-10",
+      "category": "jack",
+      "number": 10,
+      "title": "El Extraño mundo de Jack · 10",
+      "width": 1199,
+      "height": 1501,
+      "src": "assets/images/cards/jack/jack-10.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "jack-11",
+      "category": "jack",
+      "number": 11,
+      "title": "El Extraño mundo de Jack · 11",
+      "width": 760,
+      "height": 960,
+      "src": "assets/images/cards/jack/jack-11.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "jack-12",
+      "category": "jack",
+      "number": 12,
+      "title": "El Extraño mundo de Jack · 12",
+      "width": 1000,
+      "height": 1000,
+      "src": "assets/images/cards/jack/jack-12.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "jack-13",
+      "category": "jack",
+      "number": 13,
+      "title": "El Extraño mundo de Jack · 13",
+      "width": 847,
+      "height": 1200,
+      "src": "assets/images/cards/jack/jack-13.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "jack-14",
+      "category": "jack",
+      "number": 14,
+      "title": "El Extraño mundo de Jack · 14",
+      "width": 736,
+      "height": 981,
+      "src": "assets/images/cards/jack/jack-14.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "jack-15",
+      "category": "jack",
+      "number": 15,
+      "title": "El Extraño mundo de Jack · 15",
+      "width": 1199,
+      "height": 1190,
+      "src": "assets/images/cards/jack/jack-15.webp",
+      "source": "minigame"
+    },
+    {
+      "id": "disney-09",
+      "category": "disney",
+      "number": 9,
+      "title": "Disney · 09",
+      "width": 632,
+      "height": 1264,
+      "src": "assets/images/cards/disney/disney-09.webp",
+      "source": "minigame"
+    }
+  ]
+}

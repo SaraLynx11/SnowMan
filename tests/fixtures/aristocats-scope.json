@@ -1,0 +1,14 @@
+{
+  "js/core.js": "806ffeae98c11d5366cb94579879a8f9c309341e9df4f7e4fba3beebac46d388",
+  "js/audio.js": "fb547886ccd4235ae16cd955a46235d522d73391ba7b2932b0d52a731804f937",
+  "js/reset.js": "02e79d0e41306e34b858646383b7ea7294ffe90a48b3ff29a9e7ae2d2f1dc813",
+  "js/discord/claim.js": "73c1e48bfbe8efb035efc125804e7551d2af074658cb9af64f0b523f9f65513d",
+  "api/reclamar.js": "ebe8a2f824f19daaa00a0ec4b728c5ad8dade854f032992a33e67720dba69cbb",
+  "server/discord/api/reclamar.js": "e0ab24e972aa9fdcbe15b7bd0fd94e1b9e3e93382de7b1359b19abb5fc0e1aa4",
+  "js/games/arcade.js": "03787bc54f5dccc6fc9c8a29b17402055bad95cc97edb68c0566d53d9a6a832b",
+  "js/games/art.js": "4172338756270e56070c81f175f52d9dbc608551f8af06471ac1604a0d392783",
+  "js/games/icebreaker.js": "4a471f68b6c552090c6496a91cab5a6520955487214fd8e5c390992140c8c678",
+  "js/games/minigames.js": "4a4b02485d8531f68a9db3e01ff042bc219f8d2c82f2b05e992e9e8286d7b618",
+  "js/games/progress.js": "23f3bd94f05f306fcfc2853ec8db2ada9337d83a593bd7a63fbeb45f5c9a033f",
+  "js/games/winter.js": "776498af327f7e395c63c4c53fb676836317ab377edb02699017ff74a77458ec"
+}

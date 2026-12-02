@@ -18,7 +18,7 @@ const assets=JSON.parse(assetsText.slice(start).trim().replace(/;$/,''));
 assert(!/data:(?:image|audio)\//.test(html+assetsText));
 assert(!/__[A-Z_]+__/.test(html+assetsText));
 assert(!/file:\/\/\/|\b[A-Z]:[\\/]/i.test(html+assetsText));
-assert.equal(assets.rooms.length,5);assert.equal(assets.cards.cards.length,123);assert.equal(assets.audio.length,6);assert.deepEqual(assets.giftArt.map(a=>a.length),[5,5,5,5,4]);
+assert.equal(assets.rooms.length,5);assert.equal(assets.cards.cards.length,133);assert.equal(assets.audio.length,6);assert.deepEqual(assets.giftArt.map(a=>a.length),[5,5,5,5,4]);
 for(const card of assets.cards.cards)assert((await readFile(path.join(ROOT,card.src))).length>0,card.id);
 for(const match of html.matchAll(/<(?:script|link)\b[^>]*(?:src|href)="([^"]+)"/g))assert((await readFile(path.join(ROOT,match[1]))).length>0);
 for(const item of audit.assets){const raw=await readFile(path.join(ROOT,item.file));assert.equal(raw.length,item.bytes,item.file);assert.equal(createHash('sha256').update(raw).digest('hex'),item.sha256,item.file);}
@@ -36,5 +36,5 @@ try{
  const music=await fetch(base+'/'+assets.audio[0].src,{headers:{Range:'bytes=0-99'}});assert.equal(music.status,206);assert.equal((await music.arrayBuffer()).byteLength,100);assert.equal(music.headers.get('content-type'),'audio/mp4');
 }finally{server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}
 process.chdir(ROOT);const require=createRequire(import.meta.url);
-for(const test of ['core','navigation','icebreaker','interactions','game-progress','celebration','cards','card-rewards','cookies','cookie-export','wishes','audio','discord','reset'])await require(path.join(ROOT,'tests',test+'.cjs'));
-console.log(`PASS: ${audit.uniqueAssets} archivos multimedia originales íntegros; referencias locales; 25 premios; 123 tarjetas; 11 retos; servidor con audio por rangos y carpetas privadas excluidas.`);
+for(const test of ['core','navigation','icebreaker','interactions','game-progress','celebration','cards','cards-aristocats','bakery-brave','card-rewards','cookies','cookie-export','wishes','audio','discord','reset'])await require(path.join(ROOT,'tests',test+'.cjs'));
+console.log(`PASS: ${audit.uniqueAssets} archivos multimedia originales íntegros; referencias locales; 25 premios; 133 tarjetas; 11 retos; servidor con audio por rangos y carpetas privadas excluidas.`);

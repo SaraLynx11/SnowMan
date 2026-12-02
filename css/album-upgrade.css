@@ -1,4 +1,5 @@
 /* Local decorations share the existing transparent Christmas atlas. */
+.album-dialog[data-category=aristocats]{--accent:#9e6b82}.card-dialog[data-category=aristocats]{background:radial-gradient(ellipse at 50% 15%,#684754,#172d34 70%)}
 .prize-candy{position:absolute;top:130px;width:78px;height:130px;z-index:0;opacity:.95;filter:drop-shadow(0 3px 4px #0007) drop-shadow(0 0 8px #ffcb7e44);animation:candyWelcome .3s ease-out both}
 .prize-candy-left{left:-5px;--candy-angle:-12deg}
 .prize-candy-right{right:-5px;--candy-angle:12deg;scale:-1 1}
